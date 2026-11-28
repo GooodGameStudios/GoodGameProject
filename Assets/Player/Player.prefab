@@ -197,6 +197,7 @@ GameObject:
   - component: {fileID: 7776520026460332117}
   - component: {fileID: 3511526551297887182}
   - component: {fileID: 347475871994861900}
+  - component: {fileID: 9092459168167098581}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -780,6 +781,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ColumnPuzzleInteractor
   playerCamera: {fileID: 760292458497740662}
   interactDistance: 3
+--- !u!114 &9092459168167098581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588114378868659741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030f6d7ccacfda14b888fe707f1f573a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
 --- !u!1 &5167313214710471193
 GameObject:
   m_ObjectHideFlags: 0

@@ -32,6 +32,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float mantleMinHeight = 0.4f;
     [SerializeField] private float mantleForwardDistance = 0.3f;
 
+
     private PlayerStamina stamina;
 
     private Vector2 moveInput;

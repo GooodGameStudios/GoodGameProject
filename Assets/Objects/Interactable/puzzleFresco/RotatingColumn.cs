@@ -4,7 +4,6 @@ using UnityEngine;
 public class RotatingColumn : MonoBehaviour
 {
     [SerializeField] private int correctTurn;
-    [SerializeField] private float rotationDuration = 0.3f;
     [SerializeField] private PuzzleManager manager;
 
     private int currentTurn;
@@ -25,10 +24,10 @@ public class RotatingColumn : MonoBehaviour
         Quaternion end = start * Quaternion.Euler(0, 90, 0);
         float timer = 0f;
 
-        while (timer < rotationDuration)
+        while (timer < 0.5f)
         {
             timer += Time.deltaTime;
-            transform.localRotation = Quaternion.Slerp(start, end, timer / rotationDuration);
+            transform.localRotation = Quaternion.Slerp(start, end, timer / 0.5f);
             yield return null;
         }
 
