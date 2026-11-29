@@ -1,8 +1,8 @@
 using UnityEngine;
 
-// Podlaczany pod Damageable.onDeath rudy zlota w zlozu - po wydobyciu zamienia
-// ja w normalny podnoszalny WorldItem (fizyka + mozliwosc podniesienia),
-// zamiast niszczyc obiekt jak kamienie w zlozu.
+// Wywolywane przez GoldDepositManager, gdy ostatni kamien w zlozu zostaje
+// zniszczony - ruda od razu wypada z zloza, zamieniajac sie w normalny
+// podnoszalny WorldItem (fizyka + mozliwosc podniesienia).
 public class GoldOreNode : MonoBehaviour
 {
     [SerializeField] private ScriptableObject oreItemAsset;

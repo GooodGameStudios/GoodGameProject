@@ -1,23 +1,38 @@
+using System.Collections.Generic;
 using UnityEngine;
 
-// Odblokowuje rude zlota w zlozu, gdy wszystkie kamienie zostana zniszczone.
-// Dopoki ruda jest zablokowana, jej Collider jest wylaczony - nie da sie jej
-// wtedy ani podswietlic (PlayerInteractor), ani trafic (PlayerAttack).
-public class GoldDepositManager : MonoBehaviour
+// Reprezentuje cale zloze jako jeden logiczny cel atakow - gracz nie musi
+// celowac w kazdy kamien osobno (patrz Highlightable.AttackTarget): kazdy
+// atak trafiajacy w cokolwiek nalezace do tej samej grupy - w tym w sama
+// rude, zanim zostanie wydobyta - trafia w pierwszy wciaz zywy kamien z
+// listy "rockOrder". Gdy ostatni kamien zostaje zniszczony, ruda
+// natychmiast wypada ze zloza (GoldOreNode.OnMined).
+public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 {
-    [SerializeField] private int rockCount;
-    [SerializeField] private Collider goldOreCollider;
+    [SerializeField] private List<Damageable> rockOrder;
+    [SerializeField] private GoldOreNode goldOreNode;
 
     private int rocksDestroyed;
+
+    public void TakeDamage(float amount)
+    {
+        foreach (Damageable rock in rockOrder)
+        {
+            if (rock != null)
+            {
+                rock.TakeDamage(amount);
+                return;
+            }
+        }
+    }
 
     // Podlaczane w Inspectorze pod Damageable.onDeath kazdego kamienia w zlozu.
     public void NotifyRockDestroyed()
     {
         rocksDestroyed++;
 
-        if (rocksDestroyed >= rockCount && goldOreCollider != null)
-        {
-            goldOreCollider.enabled = true;
-        }
+        if (rocksDestroyed < rockOrder.Count) return;
+
+        if (goldOreNode != null) goldOreNode.OnMined();
     }
 }

@@ -45,6 +45,12 @@ public class Highlightable : MonoBehaviour
         }
     }
 
+    // Obiekt, ktory faktycznie powinien otrzymac atak - gdy ten obiekt nalezy do
+    // grupy (np. cale zloze), to grupa, inaczej on sam. Dzieki temu gracz nie musi
+    // celowac w konkretny element grupy (np. jeden kamien) - wystarczy, ze patrzy
+    // na ktorykolwiek z nich (patrz PlayerAttack.HitCurrentTarget).
+    public GameObject AttackTarget => group != null ? group.gameObject : gameObject;
+
     // Surowa zmiana warstwy tego konkretnego obiektu - wywolywana przez HighlightGroup
     // dla kazdego czlonka, albo przez SetHighlighted bezposrednio, gdy obiekt nie nalezy do grupy.
     public void ApplyLayer(bool highlighted)
