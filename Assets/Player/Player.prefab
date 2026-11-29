@@ -196,6 +196,8 @@ GameObject:
   - component: {fileID: 8030104956668902033}
   - component: {fileID: 7776520026460332117}
   - component: {fileID: 3511526551297887182}
+  - component: {fileID: 347475871994861900}
+  - component: {fileID: 9092459168167098581}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -444,6 +446,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 347475871994861900}
+        m_TargetAssemblyTypeName: ColumnPuzzleInteractor, Assembly-CSharp
+        m_MethodName: OnInteract
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
     m_ActionId: 37755882-1e39-4c94-bca1-197fe012d444
     m_ActionName: 'PlayerActions/PickUpItem[/Keyboard/e]'
   - m_PersistentCalls:
@@ -630,7 +644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c95f7725acad7874baeb8a5b6ab66313, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStamina
-  maxStamina: 100
+  maxStamina: 500
   runStaminaDrain: 15
   staminaRegenRate: 20
   staminaRegenDelay: 1
@@ -753,6 +767,33 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponHolderController
   inventory: {fileID: 4700681091427587542}
   weaponHolder: {fileID: 4021951116232854667}
+--- !u!114 &347475871994861900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588114378868659741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 042e41f3c68650d46915c74d10c8124f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ColumnPuzzleInteractor
+  playerCamera: {fileID: 760292458497740662}
+  interactDistance: 3
+--- !u!114 &9092459168167098581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588114378868659741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030f6d7ccacfda14b888fe707f1f573a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
 --- !u!1 &5167313214710471193
 GameObject:
   m_ObjectHideFlags: 0

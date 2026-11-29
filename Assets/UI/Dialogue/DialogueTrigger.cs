@@ -12,7 +12,6 @@ public class DialogueTrigger : MonoBehaviour
     //trigger
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("fsdfsdfdsdfsfsd");
         if (!other.CompareTag("Player")) 
             return;
         if (hasTriggered)
