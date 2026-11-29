@@ -9,6 +9,9 @@ public class Damageable : MonoBehaviour, IDamageable
     [SerializeField] private float maxHealth = 50f;
     [SerializeField] private UnityEvent onDamaged;
     [SerializeField] private UnityEvent onDeath;
+    // Dla obiektow, ktore po smierci maja po prostu zniknac (np. kamienie w zlozu) -
+    // bez potrzeby podpinania Destroy w onDeath recznie w Inspectorze.
+    [SerializeField] private bool destroyOnDeath;
 
     private float currentHealth;
     private bool isDead;
@@ -32,6 +35,8 @@ public class Damageable : MonoBehaviour, IDamageable
         {
             isDead = true;
             onDeath?.Invoke();
+
+            if (destroyOnDeath) Destroy(gameObject);
         }
     }
 }

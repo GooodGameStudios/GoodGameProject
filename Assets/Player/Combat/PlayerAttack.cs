@@ -53,7 +53,14 @@ public class PlayerAttack : MonoBehaviour
 
         if (target.TryGetComponent(out IDamageable damageable))
         {
-            damageable.TakeDamage(weapon.Damage);
+            // Cele oznaczone jako IRequiresPickaxe (np. kamienie/ruda w zlozu) przyjmuja
+            // obrazenia tylko od bron oznaczonych jako kilof - inne bronie je ignoruja.
+            bool requiresPickaxe = target.GetComponent<IRequiresPickaxe>() != null;
+
+            if (!requiresPickaxe || weapon.IsPickaxe)
+            {
+                damageable.TakeDamage(weapon.Damage);
+            }
         }
 
         if (weapon.Knockback > 0f && target.TryGetComponent(out Rigidbody rb))

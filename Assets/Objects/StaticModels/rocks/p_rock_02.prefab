@@ -95,6 +95,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 485857c1ac4d1ac43b6aee71113b8db3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3073029823463108708}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 485857c1ac4d1ac43b6aee71113b8db3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8919296424036342790}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 485857c1ac4d1ac43b6aee71113b8db3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2558495730710441245}
   m_SourcePrefab: {fileID: 100100000, guid: 485857c1ac4d1ac43b6aee71113b8db3, type: 3}
 --- !u!1 &1266104870163838971 stripped
 GameObject:
@@ -124,6 +130,41 @@ CapsuleCollider:
   m_Height: 0.587999
   m_Direction: 1
   m_Center: {x: 0.013398424, y: 0.0018201321, z: 0.00036278367}
+--- !u!114 &8919296424036342790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266104870163838971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68870bb8c2398df479987905bb0ccdf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlightable
+  outlineLayerName: Outline
+  group: {fileID: 0}
+  onlyHighlightWhenGrouped: 1
+--- !u!114 &2558495730710441245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1266104870163838971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  maxHealth: 50
+  onDamaged:
+    m_PersistentCalls:
+      m_Calls: []
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
+  destroyOnDeath: 0
 --- !u!4 &1934800746934545729 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 485857c1ac4d1ac43b6aee71113b8db3, type: 3}
