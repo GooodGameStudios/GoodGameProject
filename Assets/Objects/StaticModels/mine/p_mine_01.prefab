@@ -88,6 +88,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: f_mine_01
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 05fe7c35a31072a428ed6f973212956f, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 05fe7c35a31072a428ed6f973212956f, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
