@@ -200,7 +200,8 @@ MonoBehaviour:
   torqueRange: 2
   rigidbodyMass: 10
   rigidbodyDrag: 0.8
-  lifetime: 3
+  fallDuration: 4
+  fadeDuration: 2
 --- !u!114 &5458665301951650765
 MonoBehaviour:
   m_ObjectHideFlags: 0
