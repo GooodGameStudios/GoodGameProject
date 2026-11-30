@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9df46fcb-50e5-4f06-88be-e5d904d9d53a}">
+		<property name="assetPath">
+			<value>Landing_Water_01.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.86612500000000003</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{470363ce-10ef-4faf-acfc-9241428e9b29}</destination>
+		</relationship>
+	</object>
+</objects>

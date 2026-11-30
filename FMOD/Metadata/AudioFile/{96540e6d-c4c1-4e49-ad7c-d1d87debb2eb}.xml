@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{96540e6d-c4c1-4e49-ad7c-d1d87debb2eb}">
+		<property name="assetPath">
+			<value>Footsteps_Gold_01.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.87387499999999996</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{470363ce-10ef-4faf-acfc-9241428e9b29}</destination>
+		</relationship>
+	</object>
+</objects>

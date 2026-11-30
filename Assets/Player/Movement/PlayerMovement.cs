@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -32,20 +33,25 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float mantleMinHeight = 0.4f;
     [SerializeField] private float mantleForwardDistance = 0.3f;
 
+    [Header("Audio")]
+    [SerializeField] private Footsteps footsteps;
+
 
     private PlayerStamina stamina;
 
-    private Vector2 moveInput;
+    public Vector2 moveInput;
 
     private bool isClimbing;
     private Vector3 climbWallNormal;
-    private bool wallJumpRequested;
+    public bool wallJumpRequested;
 
-    private bool jumpRequested;
-    private bool isGrounded;
+    public bool jumpRequested;
+    public bool isGrounded;
+
+    public event Action OnLanded;
 
     private bool dashRequested;
-    private bool isDashing;
+    public bool isDashing;
 
     private Vector3 dashDirection;
     private float dashTimer;
@@ -156,10 +162,12 @@ public class PlayerMovement : MonoBehaviour
             if (isClimbing)
             {
                 wallJumpRequested = true;
+                //footsteps.IsJumpingTrue();
             }
             else if (!isDashing)
             {
                 jumpRequested = true;
+                //footsteps.IsJumpingTrue();
             }
         }
     }
@@ -280,11 +288,15 @@ public class PlayerMovement : MonoBehaviour
         Vector3 horizontalVelocity = direction * currentSpeed;
 
         controller.Move(horizontalVelocity * Time.deltaTime);
+
+        
     }
 
     //Raycast, sprawdza czy dotyka ziemi
     private void CheckGround()
     {
+        bool wasGrounded = isGrounded;
+
         Vector3 rayOrigin = controller.bounds.center;
 
         float rayLength = controller.bounds.extents.y + 0.30f;
@@ -296,6 +308,11 @@ public class PlayerMovement : MonoBehaviour
             ~0,
             QueryTriggerInteraction.Ignore
         );
+
+        if (isGrounded && !wasGrounded)
+        {
+            OnLanded?.Invoke();
+        }
     }
 
     //Grawitacja
