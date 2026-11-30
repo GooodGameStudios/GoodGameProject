@@ -14,10 +14,10 @@ public class Damageable : MonoBehaviour, IDamageable
     [SerializeField] private bool destroyOnDeath;
 
     private float currentHealth;
-    private bool isDead;
 
     public float CurrentHealth => currentHealth;
     public float MaxHealth => maxHealth;
+    public bool IsDead { get; private set; }
 
     private void Awake()
     {
@@ -26,14 +26,14 @@ public class Damageable : MonoBehaviour, IDamageable
 
     public void TakeDamage(float amount)
     {
-        if (isDead) return;
+        if (IsDead) return;
 
         currentHealth = Mathf.Max(0f, currentHealth - amount);
         onDamaged?.Invoke();
 
         if (currentHealth <= 0f)
         {
-            isDead = true;
+            IsDead = true;
             onDeath?.Invoke();
 
             if (destroyOnDeath) Destroy(gameObject);

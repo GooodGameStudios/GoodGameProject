@@ -32,6 +32,21 @@ public class Highlightable : MonoBehaviour
         if (group != null) group.Unregister(this);
     }
 
+    // Wywolywane np. przy smierci obiektu, ktory jeszcze chwile zyje (fizyka +
+    // opozniony Destroy) - w przeciwienstwie do samego "enabled = false", to
+    // faktycznie wyrejestrowuje obiekt z grupy, zeby HighlightGroup.SetHighlighted
+    // (ktore wola ApplyLayer bezposrednio, z pominieciem enabled) juz go nie dotykalo.
+    public void LeaveGroup()
+    {
+        if (group != null)
+        {
+            group.Unregister(this);
+            group = null;
+        }
+
+        ApplyLayer(false);
+    }
+
     // Wywolywane przez PlayerInteractor, gdy gracz zaczyna/przestaje patrzec na ten obiekt.
     public void SetHighlighted(bool highlighted)
     {

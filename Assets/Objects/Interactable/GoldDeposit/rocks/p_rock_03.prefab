@@ -97,7 +97,13 @@ PrefabInstance:
       addedObject: {fileID: 1312414487485098564}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 855f1cc9f62cfb443ab3aee193bcee8e, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 7641867834141735138}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 855f1cc9f62cfb443ab3aee193bcee8e, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 3131853231012922547}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 855f1cc9f62cfb443ab3aee193bcee8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7751799392721265143}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 855f1cc9f62cfb443ab3aee193bcee8e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6082294713141972168}
@@ -130,6 +136,33 @@ CapsuleCollider:
   m_Height: 0.759149
   m_Direction: 1
   m_Center: {x: 0, y: 0.0018152297, z: -0.000037766993}
+--- !u!54 &7641867834141735138
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8358983485153604070}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!114 &3131853231012922547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -145,6 +178,24 @@ MonoBehaviour:
   outlineLayerName: Outline
   group: {fileID: 0}
   onlyHighlightWhenGrouped: 1
+--- !u!114 &7751799392721265143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8358983485153604070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+  minImpulse: 1
+  maxImpulse: 3
+  torqueRange: 2
+  rigidbodyMass: 10
+  rigidbodyDrag: 0.8
+  lifetime: 3
 --- !u!114 &6082294713141972168
 MonoBehaviour:
   m_ObjectHideFlags: 0

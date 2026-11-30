@@ -18,7 +18,7 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     {
         foreach (Damageable rock in rockOrder)
         {
-            if (rock != null)
+            if (rock != null && !rock.IsDead)
             {
                 rock.TakeDamage(amount);
                 return;
