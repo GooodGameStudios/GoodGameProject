@@ -34,7 +34,7 @@ public class Footsteps : MonoBehaviour
     {
         if (playerMovement.IsMoving)
         {
-            float footstepInterval = playerMovement.isRunning ? 0.2f : 0.35f;
+            float footstepInterval = playerMovement.isRunning ? 0.25f : 0.45f;
 
             if (Time.time - lastFootstepTime > footstepInterval)
             {
@@ -61,22 +61,6 @@ public class Footsteps : MonoBehaviour
             PlaySurfaceSound(footstepsSoundInstance, footstepsEvent, layerName);
         }
     }
-
-    //private void PlayJump()
-    //{
-    //    if (IsGrounded())
-    //    {
-    //        RaycastHit hit;
-    //        if (Physics.Raycast(transform.position, Vector3.down, out hit, distToGround + 0.5f))
-    //        {
-    //            int layerIndex = hit.collider.gameObject.layer;
-    //            string layerName = LayerMask.LayerToName(layerIndex);
-    //            PlaySurfaceSound(jumpSoundInstance, jumpEvent, layerName);
-    //        }
-    //        isGrounded = false;
-    //        isJumping = true;
-    //    }
-    //}
 
     private void PlayDash(EventInstance soundInstance, EventReference eventRef)
     {
