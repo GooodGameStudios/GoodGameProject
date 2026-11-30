@@ -38,11 +38,10 @@ public class Highlightable : MonoBehaviour
     // (ktore wola ApplyLayer bezposrednio, z pominieciem enabled) juz go nie dotykalo.
     public void LeaveGroup()
     {
-        if (group != null)
-        {
-            group.Unregister(this);
-            group = null;
-        }
+        // Zostaje zarejestrowany (nie null'ujemy "group"): SetHighlighted(false), ktore
+        // PlayerInteractor wywola na tym obiekcie przy zmianie celu, wciaz musi dojsc
+        // do grupy, zeby poprawnie zgasic podswietlenie calego zloza.
+        if (group != null) group.Unregister(this);
 
         ApplyLayer(false);
     }
