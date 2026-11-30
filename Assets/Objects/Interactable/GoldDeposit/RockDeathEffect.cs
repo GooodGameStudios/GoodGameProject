@@ -27,6 +27,13 @@ public class RockDeathEffect : MonoBehaviour
     [SerializeField] private float fallDuration = 2f;
     [SerializeField] private float fadeDuration = 1f;
 
+    // Kamienie w scianie czesto nachodza na siebie collider'ami - w momencie
+    // wlaczenia fizyki PhysX moze w jednym kroku wypychac je z nakladania sie
+    // kolizji z sasiadami ("eksplozja fizyki"), co wyglada jak wystrzal
+    // niezaleznie od AddForce powyzej.
+    [SerializeField] private float maxLaunchVelocity = 6f;
+    [SerializeField] private int settleFixedFrames = 3;
+
     private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
 
     private Renderer rockRenderer;
@@ -53,6 +60,7 @@ public class RockDeathEffect : MonoBehaviour
 
         rb.mass = rigidbodyMass;
         rb.linearDamping = rigidbodyDrag;
+        rb.maxLinearVelocity = maxLaunchVelocity;
         rb.isKinematic = false;
 
         rb.AddForce(Random.onUnitSphere * Random.Range(minImpulse, maxImpulse), ForceMode.Impulse);
@@ -64,7 +72,21 @@ public class RockDeathEffect : MonoBehaviour
             baseColor = dyingMaterial.GetColor(BaseColorId);
         }
 
+        StartCoroutine(SettlePhysics(rb));
         StartCoroutine(FallThenFade());
+    }
+
+    // Gasi predkosc przez kilka pierwszych krokow fizyki, zeby wypychanie z
+    // nakladania sie kolizji z sasiadujacymi kamieniami bylo plynne, a nie
+    // jednorazowym impulsem - oprocz samego capu maxLinearVelocity powyzej.
+    private IEnumerator SettlePhysics(Rigidbody rb)
+    {
+        for (int i = 0; i < settleFixedFrames; i++)
+        {
+            yield return new WaitForFixedUpdate();
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+        }
     }
 
     private IEnumerator FallThenFade()

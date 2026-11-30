@@ -14,10 +14,46 @@ using UnityEngine.Events;
 // recznego grzebania w YAML prefaba.
 public static class RockWallSetupTool
 {
+    private const string FinalWallPrefabPath = "Assets/Objects/Interactable/GoldDeposit/final wall.prefab";
+
     [MenuItem("Tools/Gold Deposit/Configure Final Wall Rocks")]
     private static void ConfigureFinalWallRocks()
     {
-        ConfigureRocksInPrefab("Assets/Objects/Interactable/GoldDeposit/final wall.prefab");
+        ConfigureRocksInPrefab(FinalWallPrefabPath);
+    }
+
+    // Zeruje minImpulse/maxImpulse na juz skonfigurowanych RockDeathEffect -
+    // kamienie po smierci maja po prostu opadac pod wplywem grawitacji, a nie
+    // byc "wystrzeliwane" losowym AddForce.
+    [MenuItem("Tools/Gold Deposit/Remove Launch Impulse From Final Wall Rocks")]
+    private static void RemoveLaunchImpulseFromFinalWallRocks()
+    {
+        RemoveLaunchImpulseInPrefab(FinalWallPrefabPath);
+    }
+
+    private static void RemoveLaunchImpulseInPrefab(string prefabPath)
+    {
+        GameObject root = PrefabUtility.LoadPrefabContents(prefabPath);
+
+        try
+        {
+            RockDeathEffect[] rockDeathEffects = root.GetComponentsInChildren<RockDeathEffect>(true);
+
+            foreach (RockDeathEffect rockDeathEffect in rockDeathEffects)
+            {
+                SerializedObject so = new SerializedObject(rockDeathEffect);
+                so.FindProperty("minImpulse").floatValue = 0f;
+                so.FindProperty("maxImpulse").floatValue = 0f;
+                so.ApplyModifiedProperties();
+            }
+
+            PrefabUtility.SaveAsPrefabAsset(root, prefabPath);
+            Debug.Log($"{prefabPath}: wyzerowano impuls na {rockDeathEffects.Length} kamieniach.");
+        }
+        finally
+        {
+            PrefabUtility.UnloadPrefabContents(root);
+        }
     }
 
     private static void ConfigureRocksInPrefab(string prefabPath)

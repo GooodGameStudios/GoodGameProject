@@ -221,6 +221,14 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 3347196787795556656, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3347196787795556656, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3679980767646782266, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
       propertyPath: m_Name
       value: p_rock_02
@@ -273,6 +281,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -417,6 +433,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (4)
@@ -690,6 +714,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -834,6 +866,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -1074,6 +1114,14 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (3)
@@ -1223,6 +1271,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -1367,6 +1423,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (2)
@@ -1511,6 +1575,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (3)
@@ -1747,6 +1819,14 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (1)
@@ -1799,6 +1879,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -2007,6 +2095,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: maxLaunchVelocity
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8574628918505093362, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
       propertyPath: group
       value: 
@@ -2135,6 +2227,14 @@ PrefabInstance:
     - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
@@ -2284,6 +2384,14 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (4)
@@ -2336,6 +2444,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -2571,6 +2687,14 @@ PrefabInstance:
     - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
@@ -2817,6 +2941,14 @@ PrefabInstance:
       propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: RockDeathEffect, Assembly-CSharp
       objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (5)
@@ -2869,6 +3001,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (1)
@@ -3013,6 +3153,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -3157,6 +3305,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: group
       value: 
@@ -3305,6 +3461,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01
