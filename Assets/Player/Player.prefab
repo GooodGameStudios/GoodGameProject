@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1764259567761104142}
   - component: {fileID: 6475297956091368540}
   - component: {fileID: 7491940342467255334}
+  - component: {fileID: 9084141943976443684}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -28,8 +29,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 690070604154652817}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00000005724901, y: -0.00000011728592, z: -0.0000000029932066, w: 1}
-  m_LocalPosition: {x: -3.02716, y: -5.49, z: 4.2667217}
+  m_LocalRotation: {x: -0.00000003767025, y: -0.7184576, z: -0.000000043212967, w: 0.6955708}
+  m_LocalPosition: {x: 176.225, y: -4.361, z: -87.614}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -170,6 +171,20 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &9084141943976443684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 690070604154652817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &1588114378868659741
 GameObject:
   m_ObjectHideFlags: 0
@@ -778,8 +793,8 @@ MonoBehaviour:
   handsAnimator: {fileID: 264153484960280200}
   swingTrigger: HitPickaxe
   pickUpTrigger: PickUp
-  pullPickaxeTrigger: PullPickaxe
-  hidePickaxeTrigger: HidePickaxe
+  drawTrigger: Draw
+  holsterTrigger: Holster
   holdingPickaxeBool: HoldingPickaxe
 --- !u!114 &7199483918065800874
 MonoBehaviour:

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f0f7ceb3-f5b5-4822-9681-149ce75529fc}">
+		<property name="assetPath">
+			<value>Footsteps_Stone_06.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.87387499999999996</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{470363ce-10ef-4faf-acfc-9241428e9b29}</destination>
+		</relationship>
+	</object>
+</objects>
