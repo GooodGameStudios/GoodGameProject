@@ -190,6 +190,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+  dyingMaterial: {fileID: 2100000, guid: 185798bfa28aa374892ab35ec14e7b59, type: 2}
   minImpulse: 1
   maxImpulse: 3
   torqueRange: 2
