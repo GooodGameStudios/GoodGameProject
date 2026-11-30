@@ -39,4 +39,17 @@ public class Damageable : MonoBehaviour, IDamageable
             if (destroyOnDeath) Destroy(gameObject);
         }
     }
+
+    // Wymusza smierc niezaleznie od obecnego HP - np. przy zawaleniu sciany
+    // zloza, gdzie reszta kamieni "umiera" naraz, nie przez normalne obrazenia.
+    public void Kill()
+    {
+        if (IsDead) return;
+
+        currentHealth = 0f;
+        IsDead = true;
+        onDeath?.Invoke();
+
+        if (destroyOnDeath) Destroy(gameObject);
+    }
 }

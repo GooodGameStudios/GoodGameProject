@@ -7,10 +7,16 @@ using UnityEngine;
 // rude, zanim zostanie wydobyta - trafia w pierwszy wciaz zywy kamien z
 // listy "rockOrder". Gdy ostatni kamien zostaje zniszczony, cala ruda z
 // "goldOreNodes" natychmiast wypada ze zloza (GoldOreNode.OnMined).
+//
+// Dla duzych scian zlozowych: po "collapseAfterRocks" wybitych kamieniach
+// (0 = wylaczone) reszta kamieni w "rockOrder" "umiera" naraz (Damageable.Kill),
+// symulujac zawalenie sie sciany - kazdy z nich odpala wlasny RockDeathEffect
+// (fizyka + fade), tak jak przy normalnej smierci.
 public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 {
     [SerializeField] private List<Damageable> rockOrder;
     [SerializeField] private List<GoldOreNode> goldOreNodes;
+    [SerializeField] private int collapseAfterRocks;
 
     private int rocksDestroyed;
 
@@ -31,11 +37,24 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     {
         rocksDestroyed++;
 
+        if (collapseAfterRocks > 0 && rocksDestroyed == collapseAfterRocks)
+        {
+            CollapseRemainingRocks();
+        }
+
         if (rocksDestroyed < rockOrder.Count) return;
 
         foreach (GoldOreNode goldOreNode in goldOreNodes)
         {
             if (goldOreNode != null) goldOreNode.OnMined();
+        }
+    }
+
+    private void CollapseRemainingRocks()
+    {
+        foreach (Damageable rock in rockOrder)
+        {
+            if (rock != null && !rock.IsDead) rock.Kill();
         }
     }
 }
