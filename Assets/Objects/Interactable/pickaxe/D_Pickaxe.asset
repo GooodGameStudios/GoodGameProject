@@ -15,7 +15,9 @@ MonoBehaviour:
   itemId: 
   itemName: Pickaxe
   icon: {fileID: 0}
-  damage: 10
+  damage: 50
   knockback: 5
   maxDurability: 100
   prefab: {fileID: 8977043314799483984, guid: c045d6e96b28aee42aca7ac11bdfb89d, type: 3}
+  isPickaxe: 1
+  itemAnimationId: 1

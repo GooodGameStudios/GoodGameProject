@@ -8,8 +8,13 @@ public class HandsAnimationController : MonoBehaviour
     [SerializeField] private Animator handsAnimator;
     [SerializeField] private string swingTrigger = "HitPickaxe";
     [SerializeField] private string pickUpTrigger = "PickUp";
-    [SerializeField] private string pullPickaxeTrigger = "PullPickaxe";
-    [SerializeField] private string hidePickaxeTrigger = "HidePickaxe";
+    [SerializeField] private string drawTrigger = "Draw";
+    [SerializeField] private string holsterTrigger = "Holster";
+
+    // Trwaly bool (w odroznieniu od triggerow powyzej) - pozwala Animatorowi
+    // rozpoznac w warunku przejscia z "pick_up", czy po animacji podniesienia
+    // przedmiotu wrocic do goleych rak, czy do trzymania kilofa.
+    [SerializeField] private string holdingPickaxeBool = "HoldingPickaxe";
 
     private void OnEnable()
     {
@@ -32,7 +37,8 @@ public class HandsAnimationController : MonoBehaviour
         if (handsAnimator == null) return;
 
         bool hasWeapon = inventory.ActiveSlot?.Item is WeaponData;
-        handsAnimator.SetTrigger(hasWeapon ? pullPickaxeTrigger : hidePickaxeTrigger);
+        handsAnimator.SetBool(holdingPickaxeBool, hasWeapon);
+        handsAnimator.SetTrigger(hasWeapon ? drawTrigger : holsterTrigger);
     }
 
     // Uruchamiane, gdy PlayerAttack faktycznie wykona atak (bron w rece, cooldown gotowy).

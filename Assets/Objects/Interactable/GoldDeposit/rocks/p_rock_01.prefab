@@ -95,6 +95,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dccfaa2939503d40883c9bf5bc89fb5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 402222606007698546}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dccfaa2939503d40883c9bf5bc89fb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5190956868469823206}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 1dccfaa2939503d40883c9bf5bc89fb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5458665301951650765}
   m_SourcePrefab: {fileID: 100100000, guid: 1dccfaa2939503d40883c9bf5bc89fb5, type: 3}
 --- !u!4 &2830742539359154144 stripped
 Transform:
@@ -129,3 +135,38 @@ CapsuleCollider:
   m_Height: 0.9821343
   m_Direction: 1
   m_Center: {x: -0.010627016, y: 0.054356366, z: 0.03416322}
+--- !u!114 &5190956868469823206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3171380744168060250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68870bb8c2398df479987905bb0ccdf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlightable
+  outlineLayerName: Outline
+  group: {fileID: 0}
+  onlyHighlightWhenGrouped: 1
+--- !u!114 &5458665301951650765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3171380744168060250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  maxHealth: 50
+  onDamaged:
+    m_PersistentCalls:
+      m_Calls: []
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
+  destroyOnDeath: 0

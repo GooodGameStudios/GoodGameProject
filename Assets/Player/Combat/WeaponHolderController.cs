@@ -14,10 +14,6 @@ public class WeaponHolderController : MonoBehaviour
     // czeka na zakonczenie animacji chowania (HidePickaxeStateBehaviour).
     private bool pendingClear;
 
-    // Gdy wybieramy bron z pustej reki, model nie pojawia sie od razu -
-    // czeka na start animacji wyciagania (PullPickaxeStateBehaviour).
-    private GameObject pendingWeaponPrefab;
-
     private void OnEnable()
     {
         Inventory.OnActiveSlotSelected += HandleActiveSlotSelected;
@@ -25,6 +21,7 @@ public class WeaponHolderController : MonoBehaviour
         Inventory.OnItemRemoved += HandleItemRemoved;
         HidePickaxeStateBehaviour.OnHidePickaxeFinished += ClearPendingView;
         PullPickaxeStateBehaviour.OnPullPickaxeStarted += HandlePullPickaxeStarted;
+        PickUpStateBehaviour.OnPickUpStarted += HandlePickUpStarted;
         PlayerItemPickup.OnHeldItemDropped += ClearPendingView;
     }
 
@@ -35,6 +32,7 @@ public class WeaponHolderController : MonoBehaviour
         Inventory.OnItemRemoved -= HandleItemRemoved;
         HidePickaxeStateBehaviour.OnHidePickaxeFinished -= ClearPendingView;
         PullPickaxeStateBehaviour.OnPullPickaxeStarted -= HandlePullPickaxeStarted;
+        PickUpStateBehaviour.OnPickUpStarted -= HandlePickUpStarted;
         PlayerItemPickup.OnHeldItemDropped -= ClearPendingView;
     }
 
@@ -57,10 +55,8 @@ public class WeaponHolderController : MonoBehaviour
         InventorySlot slot = inventory.ActiveSlot;
         if (slot?.Item is not WeaponData weapon || weapon.Prefab == null)
         {
-            // Nic nowego do pokazania - odwolujemy ewentualne czekajace pojawienie sie
-            // broni, a jesli w reku juz byl model, usuwamy go dopiero gdy animacja
-            // chowania pickaxe faktycznie sie zakonczy.
-            pendingWeaponPrefab = null;
+            // Nic nowego do pokazania - jesli w reku juz byl model, usuwamy go
+            // dopiero gdy animacja chowania pickaxe faktycznie sie zakonczy.
             pendingClear = currentView != null;
             return;
         }
@@ -72,20 +68,40 @@ public class WeaponHolderController : MonoBehaviour
         if (currentView != null)
         {
             ShowWeapon(weapon.Prefab);
-            return;
         }
 
         // Rece sa puste - model pojawi sie dopiero na starcie animacji wyciagania
-        // (PullPickaxeStateBehaviour), nie od razu po wybraniu slotu na hotbarze.
-        pendingWeaponPrefab = weapon.Prefab;
+        // (patrz HandlePullPickaxeStarted), ktora wtedy sama odczyta aktualny stan
+        // ekwipunku - zamiast zapamietywac go tutaj, co przy szybkim przelaczaniu
+        // slotow moglo rozjechac sie z tym, co faktycznie jest juz wybrane w chwili,
+        // gdy animacja startuje.
     }
 
     // Uruchamiane, gdy animacja "pulling_out_pickaxe" faktycznie sie zaczyna (PullPickaxeStateBehaviour).
+    // Jesli model juz istnieje, byl tylko schowany na czas innej animacji (np. pick_up -
+    // patrz HandlePickUpStarted) - wystarczy go z powrotem wlaczyc. Jesli nie istnieje (rece byly
+    // puste), odczytujemy aktualnie wybrany slot na zywo, zamiast korzystac z wartosci zapamietanej
+    // w chwili wcisniecia klawisza - przy szybkim przelaczaniu slotow mogloby to byc juz nieaktualne.
     private void HandlePullPickaxeStarted()
     {
-        if (pendingWeaponPrefab == null) return;
+        if (currentView != null)
+        {
+            currentView.SetActive(true);
+            return;
+        }
 
-        ShowWeapon(pendingWeaponPrefab);
+        if (inventory.ActiveSlot?.Item is WeaponData weapon && weapon.Prefab != null)
+        {
+            ShowWeapon(weapon.Prefab);
+        }
+    }
+
+    // Uruchamiane, gdy animacja "pick_up" faktycznie sie zaczyna (PickUpStateBehaviour) - kilof
+    // nie powinien byc widoczny w reku w trakcie podnoszenia przedmiotu z ziemi. Model nie jest
+    // usuwany (jak przy chowaniu bron), tylko chwilowo wylaczany - wraca w HandlePullPickaxeStarted.
+    private void HandlePickUpStarted()
+    {
+        if (currentView != null) currentView.SetActive(false);
     }
 
     // Usuwa czekajacy model, gdy animacja "hiding_pickaxe" dobiegnie konca (HidePickaxeStateBehaviour)
@@ -102,7 +118,6 @@ public class WeaponHolderController : MonoBehaviour
     private void ShowWeapon(GameObject prefab)
     {
         ClearCurrentView();
-        pendingWeaponPrefab = null;
 
         currentView = WorldItemPoolManager.Instance.Get(prefab);
         currentView.transform.SetParent(weaponHolder);

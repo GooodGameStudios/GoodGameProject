@@ -95,6 +95,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 400054558664307553}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8574628918505093362}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8544833455953774603}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4721466406038336417}
   m_SourcePrefab: {fileID: 100100000, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
 --- !u!4 &6207768425128144267 stripped
 Transform:
@@ -129,3 +138,60 @@ CapsuleCollider:
   m_Height: 0.3
   m_Direction: 1
   m_Center: {x: 0.024847224, y: -0.008894242, z: 0.0055617094}
+--- !u!114 &8574628918505093362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6732244630417864497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68870bb8c2398df479987905bb0ccdf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Highlightable
+  outlineLayerName: Outline
+  group: {fileID: 0}
+  onlyHighlightWhenGrouped: 0
+--- !u!114 &8544833455953774603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6732244630417864497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9ea535b1167c444bdabb7f6a04a910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldOreNode
+  oreItemAsset: {fileID: 11400000, guid: 8554fab477e7963459f3ccd443647d94, type: 2}
+  stackCount: 1
+  oreRigidbody: {fileID: 4721466406038336417}
+--- !u!54 &4721466406038336417
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6732244630417864497}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
