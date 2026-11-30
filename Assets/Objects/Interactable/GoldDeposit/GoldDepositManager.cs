@@ -5,12 +5,12 @@ using UnityEngine;
 // celowac w kazdy kamien osobno (patrz Highlightable.AttackTarget): kazdy
 // atak trafiajacy w cokolwiek nalezace do tej samej grupy - w tym w sama
 // rude, zanim zostanie wydobyta - trafia w pierwszy wciaz zywy kamien z
-// listy "rockOrder". Gdy ostatni kamien zostaje zniszczony, ruda
-// natychmiast wypada ze zloza (GoldOreNode.OnMined).
+// listy "rockOrder". Gdy ostatni kamien zostaje zniszczony, cala ruda z
+// "goldOreNodes" natychmiast wypada ze zloza (GoldOreNode.OnMined).
 public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 {
     [SerializeField] private List<Damageable> rockOrder;
-    [SerializeField] private GoldOreNode goldOreNode;
+    [SerializeField] private List<GoldOreNode> goldOreNodes;
 
     private int rocksDestroyed;
 
@@ -33,6 +33,9 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 
         if (rocksDestroyed < rockOrder.Count) return;
 
-        if (goldOreNode != null) goldOreNode.OnMined();
+        foreach (GoldOreNode goldOreNode in goldOreNodes)
+        {
+            if (goldOreNode != null) goldOreNode.OnMined();
+        }
     }
 }

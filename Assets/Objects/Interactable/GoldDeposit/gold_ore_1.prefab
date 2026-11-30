@@ -56,7 +56,8 @@ MonoBehaviour:
   - {fileID: 2713055603951611091}
   - {fileID: 2081890700980141968}
   - {fileID: 7875242404076082335}
-  goldOreNode: {fileID: 1608050430617133173}
+  goldOreNodes:
+  - {fileID: 1608050430617133173}
 --- !u!114 &6570823541599044982
 MonoBehaviour:
   m_ObjectHideFlags: 0
