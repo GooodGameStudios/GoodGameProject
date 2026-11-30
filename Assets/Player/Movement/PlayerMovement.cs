@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -46,6 +47,8 @@ public class PlayerMovement : MonoBehaviour
 
     public bool jumpRequested;
     public bool isGrounded;
+
+    public event Action OnLanded;
 
     private bool dashRequested;
     public bool isDashing;
@@ -292,6 +295,8 @@ public class PlayerMovement : MonoBehaviour
     //Raycast, sprawdza czy dotyka ziemi
     private void CheckGround()
     {
+        bool wasGrounded = isGrounded;
+
         Vector3 rayOrigin = controller.bounds.center;
 
         float rayLength = controller.bounds.extents.y + 0.30f;
@@ -303,6 +308,11 @@ public class PlayerMovement : MonoBehaviour
             ~0,
             QueryTriggerInteraction.Ignore
         );
+
+        if (isGrounded && !wasGrounded)
+        {
+            OnLanded?.Invoke();
+        }
     }
 
     //Grawitacja

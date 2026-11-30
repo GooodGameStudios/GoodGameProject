@@ -22,6 +22,12 @@ public class Footsteps : MonoBehaviour
     void Start()
     {
         distToGround = GetComponent<Collider>().bounds.extents.y;
+        playerMovement.OnLanded += PlayLanding;
+    }
+
+    private void OnDestroy()
+    {
+        playerMovement.OnLanded -= PlayLanding;
     }
 
     private void Update()
@@ -44,16 +50,6 @@ public class Footsteps : MonoBehaviour
 
 
     }
-
-    //#LANDING
-    private void OnCollisionEnter(Collision col)
-    {
-        if (playerMovement.jumpRequested || playerMovement.wallJumpRequested)
-        {
-            PlayLanding();
-        }
-    }
-
 
     public void PlayFootsteps()
     {
