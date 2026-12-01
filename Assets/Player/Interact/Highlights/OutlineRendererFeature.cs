@@ -87,7 +87,10 @@ public class OutlineRendererFeature : ScriptableRendererFeature
             drawingSettings.SetShaderPassName(1, new ShaderTagId("UniversalForward"));
             drawingSettings.SetShaderPassName(2, new ShaderTagId("UniversalForwardOnly"));
 
-            FilteringSettings filteringSettings = new(RenderQueueRange.opaque, layerMask);
+            // RenderQueueRange.all (nie .opaque) - obiekty z materialem Transparent
+            // (np. znikajace przez fade skaly) maja renderQueue poza zakresem opaque
+            // i zostalyby wyciete z maski outline'u, mimo ze wciaz naleza do outlineLayer.
+            FilteringSettings filteringSettings = new(RenderQueueRange.all, layerMask);
 
             RendererListParams listParams = new(renderingData.cullResults, drawingSettings, filteringSettings);
             passData.rendererList = renderGraph.CreateRendererList(listParams);

@@ -9,7 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7610983588527222233}
-  m_Layer: 0
+  - component: {fileID: 2278514548126587406}
+  - component: {fileID: 211111546082390185}
+  - component: {fileID: 3595552427355864419}
+  m_Layer: 3
   m_Name: final wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55,6 +58,69 @@ Transform:
   - {fileID: 9146647302194150581}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2278514548126587406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6297579336111862358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86f8b50eb5af9824698c21ad1152054e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldDepositManager
+  rockOrder:
+  - {fileID: 5163621711115329362}
+  - {fileID: 68624176083133601}
+  - {fileID: 8797366296614682186}
+  - {fileID: 5439197230440341920}
+  - {fileID: 5695952032985111269}
+  - {fileID: 3772920411021636691}
+  - {fileID: 8617750358261190054}
+  - {fileID: 8373435728367758869}
+  - {fileID: 4052176852067688860}
+  - {fileID: 2537995578021216608}
+  - {fileID: 1149420324216243257}
+  - {fileID: 3808466067037062282}
+  - {fileID: 1724830260858938010}
+  - {fileID: 198431073494322517}
+  - {fileID: 5235901624949267109}
+  - {fileID: 2831949699132627947}
+  - {fileID: 8047797346844663331}
+  - {fileID: 3431847453952306868}
+  - {fileID: 1209611044035099090}
+  - {fileID: 3812570088367319958}
+  goldOreNodes:
+  - {fileID: 2958073971917252798}
+  - {fileID: 7630226684420737505}
+  - {fileID: 4133352702648881908}
+  - {fileID: 8691712902048474541}
+  collapseAfterRocks: 5
+--- !u!114 &211111546082390185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6297579336111862358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 143a2fa6a47dca543945378383db2ae6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RequiresPickaxe
+--- !u!114 &3595552427355864419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6297579336111862358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0376b91f196bf784f860d04a62657145, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HighlightGroup
 --- !u!1001 &52178182235679869
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -115,10 +181,66 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1266104870163838971, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 3371787067906266445}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3347196787795556656, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3347196787795556656, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3679980767646782266, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
       propertyPath: m_Name
       value: p_rock_02
       objectReference: {fileID: 0}
+    - target: {fileID: 3679980767646782266, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8919296424036342790, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -129,6 +251,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 974019610015302771, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
   m_PrefabInstance: {fileID: 52178182235679869}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2537995578021216608 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2558495730710441245, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+  m_PrefabInstance: {fileID: 52178182235679869}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &3371787067906266445 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3347196787795556656, guid: d7ad31755f4b41f44bf91c7d5ec804a8, type: 3}
+  m_PrefabInstance: {fileID: 52178182235679869}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!1001 &144948312235706097
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -137,6 +281,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -189,20 +345,86 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 197945412575040476}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+--- !u!114 &197945412575040476 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 144948312235706097}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &1436798838968670039 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 144948312235706097}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3812570088367319958 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 144948312235706097}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &894472213364868255
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -211,10 +433,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171380744168060250, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5190956868469823206, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8165574
@@ -267,16 +509,106 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 3330050520586386646}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 3330050520586386646}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 3330050520586386646}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+--- !u!114 &3330050520586386646 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 894472213364868255}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &5042490765993582886 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
   m_PrefabInstance: {fileID: 894472213364868255}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5163621711115329362 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 894472213364868255}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &1011746496635792806
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -341,6 +673,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: p_gold_ore_01
       objectReference: {fileID: 0}
+    - target: {fileID: 3217375449411508019, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6732244630417864497, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8574628918505093362, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -351,6 +695,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2411399531533589504, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
   m_PrefabInstance: {fileID: 1011746496635792806}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8691712902048474541 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+  m_PrefabInstance: {fileID: 1011746496635792806}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9ea535b1167c444bdabb7f6a04a910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldOreNode
 --- !u!1001 &1272010486482794124
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -359,6 +714,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -411,9 +778,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1232540686156227489}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -425,6 +836,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 1272010486482794124}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1232540686156227489 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 1272010486482794124}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+--- !u!114 &2831949699132627947 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 1272010486482794124}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &1822360124804826067
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -433,6 +866,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -485,9 +930,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1871132489280001790}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -499,6 +988,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 1822360124804826067}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1871132489280001790 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 1822360124804826067}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+--- !u!114 &3431847453952306868 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 1822360124804826067}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &2071952806351050349
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -507,6 +1018,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 1312414487485098564, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Radius
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.409994
@@ -559,9 +1074,65 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 27.48
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 8598183555862951834}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -573,6 +1144,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
   m_PrefabInstance: {fileID: 2071952806351050349}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5235901624949267109 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 2071952806351050349}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &8598183555862951834 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 2071952806351050349}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!1001 &2265691590635110890
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -637,6 +1230,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: p_gold_ore_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3217375449411508019, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6732244630417864497, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8574628918505093362, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -647,6 +1252,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2411399531533589504, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
   m_PrefabInstance: {fileID: 2265691590635110890}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7630226684420737505 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+  m_PrefabInstance: {fileID: 2265691590635110890}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9ea535b1167c444bdabb7f6a04a910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldOreNode
 --- !u!1001 &2748158010859328693
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -655,6 +1271,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -707,15 +1335,81 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2782838450058166680}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+--- !u!114 &1209611044035099090 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 2748158010859328693}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &2782838450058166680 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 2748158010859328693}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &4022020613183620371 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
@@ -729,10 +1423,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171380744168060250, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5190956868469823206, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8165574
@@ -785,16 +1499,74 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2163433792030027298}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+--- !u!114 &2163433792030027298 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 4348635976784107115}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &8487665162858099666 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
   m_PrefabInstance: {fileID: 4348635976784107115}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8617750358261190054 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 4348635976784107115}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &4608722033654150616
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -803,10 +1575,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171380744168060250, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5190956868469823206, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8165574
@@ -859,11 +1651,69 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2137523956881378705}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+--- !u!114 &2137523956881378705 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 4608722033654150616}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+--- !u!114 &8373435728367758869 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 4608722033654150616}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &8531563005829615713 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
@@ -929,15 +1779,93 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 2888101835119939493}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+--- !u!114 &1724830260858938010 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 4865986750482689618}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &2888101835119939493 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 4865986750482689618}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &6630000823660495764 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
@@ -951,6 +1879,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -1003,20 +1943,86 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 5494743454538515968}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+--- !u!114 &5494743454538515968 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 5547462747933233965}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &6705568116223771275 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 5547462747933233965}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8797366296614682186 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 5547462747933233965}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &5749344803807959807
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1081,11 +2087,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: p_gold_ore_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3217375449411508019, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6732244630417864497, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: maxLaunchVelocity
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8574628918505093362, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+--- !u!114 &4133352702648881908 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+  m_PrefabInstance: {fileID: 5749344803807959807}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9ea535b1167c444bdabb7f6a04a910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldOreNode
 --- !u!4 &7980032993654490879 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2411399531533589504, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
@@ -1099,6 +2132,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 1312414487485098564, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Radius
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9851764
@@ -1151,15 +2188,93 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 4542029731869837726}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+--- !u!114 &68624176083133601 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6096584734758938729}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &4542029731869837726 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6096584734758938729}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &5412869595527890351 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
@@ -1173,6 +2288,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 1312414487485098564, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Radius
+      value: 0.18
+      objectReference: {fileID: 0}
     - target: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.409994
@@ -1225,15 +2344,93 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 4412316696462385258}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+--- !u!114 &198431073494322517 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6244345141064565149}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &4412316696462385258 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6244345141064565149}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &5272964637284166747 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
@@ -1247,6 +2444,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -1299,9 +2508,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 6483005374702823017}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1313,6 +2566,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 6432698272387838788}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6483005374702823017 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 6432698272387838788}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+--- !u!114 &8047797346844663331 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 6432698272387838788}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!1001 &6600915175943325937
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1373,15 +2648,93 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 3461233033584781574}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+--- !u!114 &1149420324216243257 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6600915175943325937}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+--- !u!114 &3461233033584781574 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6600915175943325937}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!4 &4908398942305494327 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
@@ -1451,11 +2804,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: p_gold_ore_01 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3217375449411508019, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6732244630417864497, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8574628918505093362, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+--- !u!114 &2958073971917252798 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8544833455953774603, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
+  m_PrefabInstance: {fileID: 6888370373026078901}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf9ea535b1167c444bdabb7f6a04a910, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GoldOreNode
 --- !u!4 &9146647302194150581 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2411399531533589504, guid: 4c2171c29b338ad4182bb53d3b4e5a76, type: 3}
@@ -1469,6 +2845,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 1312414487485098564, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Radius
+      value: 0.2
+      objectReference: {fileID: 0}
     - target: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.9851763
@@ -1521,15 +2901,93 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -32.267
       objectReference: {fileID: 0}
+    - target: {fileID: 3131853231012922547, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 801967423278459317}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
       propertyPath: m_Name
       value: p_rock_03 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7758138142182031308, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8358983485153604070, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+--- !u!114 &801967423278459317 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7751799392721265143, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6967848612366633026}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
+--- !u!114 &3808466067037062282 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6082294713141972168, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
+  m_PrefabInstance: {fileID: 6967848612366633026}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &9167022965162517892 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2271234455111986630, guid: 30ca746b5b2e9ef4aa2896791d07bd5e, type: 3}
@@ -1543,10 +3001,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171380744168060250, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5190956868469823206, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8165574
@@ -1599,16 +3077,74 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 5882352815118991896}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+--- !u!114 &4052176852067688860 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 8357882985417685585}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &4210409717546360808 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
   m_PrefabInstance: {fileID: 8357882985417685585}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5882352815118991896 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 8357882985417685585}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!1001 &8783738641060870018
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1617,6 +3153,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -1669,20 +3217,86 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 8744812025250587311}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+--- !u!114 &5695952032985111269 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 8783738641060870018}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &7499732081757382180 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 8783738641060870018}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8744812025250587311 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 8783738641060870018}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!1001 &9048264791790750919
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1691,6 +3305,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 306437735244556824, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.1225
@@ -1743,20 +3369,90 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 9019635927008582122}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
       propertyPath: m_Name
       value: p_rock_04 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525577783502535417, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8072788513816469322, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Radius
+      value: 0.19
+      objectReference: {fileID: 0}
+    - target: {fileID: 9145240785121700352, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+--- !u!114 &5439197230440341920 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3956990561871981927, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 9048264791790750919}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &7810255184741621089 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1293233854281273766, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
   m_PrefabInstance: {fileID: 9048264791790750919}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &9019635927008582122 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 53423023808451885, guid: 9203cdb2bdce98141b9e2429aa80e928, type: 3}
+  m_PrefabInstance: {fileID: 9048264791790750919}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect
 --- !u!1001 &9195515035711434654
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1765,10 +3461,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7610983588527222233}
     m_Modifications:
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: maxImpulse
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: minImpulse
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_Name
       value: p_rock_01
       objectReference: {fileID: 0}
+    - target: {fileID: 2662206101888596565, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171380744168060250, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5190956868469823206, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: group
+      value: 
+      objectReference: {fileID: 3595552427355864419}
     - target: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.8165574
@@ -1821,13 +3537,87 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2278514548126587406}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 6756088591356663767}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: NotifyRockDestroyed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: OnDeath
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GoldDepositManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: RockDeathEffect, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+      propertyPath: onDeath.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+--- !u!114 &3772920411021636691 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5458665301951650765, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 9195515035711434654}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f39597fcf4899468542056fd1e4d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
 --- !u!4 &3895124583970884135 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5301663785028560313, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
   m_PrefabInstance: {fileID: 9195515035711434654}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6756088591356663767 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2476833504989935689, guid: 8dda0178f413f544285904899d90e7d0, type: 3}
+  m_PrefabInstance: {fileID: 9195515035711434654}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37be1b24cb6afad4f8773a28783d2247, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockDeathEffect

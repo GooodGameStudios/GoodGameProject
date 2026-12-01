@@ -25,6 +25,12 @@ public class PlayerInteractor : MonoBehaviour
         if (Physics.Raycast(origin.position, origin.forward, out RaycastHit hit, interactDistance, interactableLayers))
         {
             hitTarget = hit.collider.GetComponentInParent<Highlightable>();
+
+            // Wylaczony Highlightable (np. martwa skala, ktora jeszcze fizycznie
+            // kozioka przed Destroy) ma nadal aktywny collider, ale nie powinien
+            // dac sie ponownie wybrac jako cel - inaczej mozna by przez niego
+            // odswiezyc/zepsuc podswietlenie reszty zloza.
+            if (hitTarget != null && !hitTarget.enabled) hitTarget = null;
         }
 
         // Jesli trafiony obiekt sie nie zmienil, nie trzeba nic aktualizowac.
