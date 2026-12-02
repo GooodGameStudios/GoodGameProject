@@ -1,53 +1,50 @@
 using UnityEngine;
 
-// Pojedyncza kaluza w swiecie - trzyma bufor ostatnich "uderzen" (krokow), ktore
-// PuddleRippleEmitter przekazuje jako fale rozchodzace sie na powierzchni. Fale
-// trafiaja do materialu przez MaterialPropertyBlock (_Ripple0.._Ripple3), zeby
-// kazda kaluza miala wlasny, niezalezny stan nawet przy wspoldzielonym materiale.
+// Pojedyncza kaluza w swiecie. Wlacza/wygasza fale (property "_WavesActive" w
+// Puddle.shadergraph) na podstawie tego, czy gracz aktualnie stoi na jej
+// colliderze (musi byc Trigger) - poza tym czasem kaluza jest plaska/bez fal.
 [RequireComponent(typeof(Renderer))]
 public class PuddleSurface : MonoBehaviour
 {
-    private const int MaxRipples = 4;
+    [SerializeField] private float fadeSpeed = 4f;
 
-    private static readonly int[] RippleIds =
-    {
-        Shader.PropertyToID("_Ripple0"),
-        Shader.PropertyToID("_Ripple1"),
-        Shader.PropertyToID("_Ripple2"),
-        Shader.PropertyToID("_Ripple3"),
-    };
+    private static readonly int WavesActiveId = Shader.PropertyToID("_WavesActive");
 
     private Renderer puddleRenderer;
     private MaterialPropertyBlock propertyBlock;
-    private int nextRippleIndex;
+    private float targetActivity;
+    private float currentActivity;
 
     private void Awake()
     {
         puddleRenderer = GetComponent<Renderer>();
         propertyBlock = new MaterialPropertyBlock();
-
-        // Startowe czasy daleko w przeszlosci, zeby shader na starcie nie rysowal
-        // fali z domyslnego (0,0,0,0) - roznica czasu wyszlaby wtedy ujemna/bliska 0.
-        puddleRenderer.GetPropertyBlock(propertyBlock);
-        foreach (int id in RippleIds)
-        {
-            propertyBlock.SetVector(id, new Vector4(0f, 0f, -1000f, 0f));
-        }
-        puddleRenderer.SetPropertyBlock(propertyBlock);
     }
 
-    // Wywolywane przez PuddleRippleEmitter, gdy cos wejdzie w te kaluze. worldPosition
-    // jest konwertowane do przestrzeni lokalnej kaluzy, zeby fala dzialala niezaleznie
-    // od obrotu/skali/pozycji konkretnego mesha w scenie (patrz Position (Object Space)
-    // w shaderze kaluzy, ktory uzywa tych samych lokalnych wspolrzednych XZ).
-    public void AddRipple(Vector3 worldPosition)
+    private void OnTriggerEnter(Collider other)
     {
-        Vector3 local = transform.InverseTransformPoint(worldPosition);
+        if (other.GetComponentInParent<PlayerMovement>() != null)
+        {
+            targetActivity = 1f;
+        }
+    }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.GetComponentInParent<PlayerMovement>() != null)
+        {
+            targetActivity = 0f;
+        }
+    }
+
+    private void Update()
+    {
+        if (Mathf.Approximately(currentActivity, targetActivity)) return;
+
+        currentActivity = Mathf.MoveTowards(currentActivity, targetActivity, fadeSpeed * Time.deltaTime);
 
         puddleRenderer.GetPropertyBlock(propertyBlock);
-        propertyBlock.SetVector(RippleIds[nextRippleIndex], new Vector4(local.x, local.z, Time.time, 0f));
+        propertyBlock.SetFloat(WavesActiveId, currentActivity);
         puddleRenderer.SetPropertyBlock(propertyBlock);
-
-        nextRippleIndex = (nextRippleIndex + 1) % MaxRipples;
     }
 }
