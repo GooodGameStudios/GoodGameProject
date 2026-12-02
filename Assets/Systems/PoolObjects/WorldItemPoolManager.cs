@@ -49,6 +49,12 @@ public class WorldItemPoolManager : MonoBehaviour
     {
         if (instanceToRelease == null) return;
 
+        // Oznacz jako podniesiony PRZED oddaniem do puli - ten sam obiekt moze zostac
+        // zaraz ponownie uzyty jako model trzymany w rece (patrz WorldItem.IsPickedUp),
+        // wiec WorldItemSaveDataProvider nie pomyli go z przedmiotem wciaz lezacym w swiecie.
+        WorldItem worldItem = instanceToRelease.GetComponentInChildren<WorldItem>(true);
+        if (worldItem != null) worldItem.MarkPickedUp();
+
         PooledObject pooledObject = instanceToRelease.GetComponentInParent<PooledObject>();
         if (pooledObject == null || pooledObject.Pool == null)
         {

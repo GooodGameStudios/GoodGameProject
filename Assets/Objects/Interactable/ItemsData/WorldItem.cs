@@ -15,12 +15,26 @@ public class WorldItem : MonoBehaviour
 
     public GameObject PoolRoot => poolRoot != null ? poolRoot : gameObject;
 
+    // Ustawiane przez WorldItemPoolManager.Release, gdy ten obiekt zostaje faktycznie
+    // podniesiony przez gracza. Ten sam, pulowany obiekt bywa potem ponownie uzyty
+    // jako model trzymany w rece (WeaponHolderController/ItemViewController) - wciaz
+    // aktywny i wciaz z komponentem WorldItem, ale logicznie juz NIE lezy w swiecie.
+    // WorldItemSaveDataProvider polega na tej fladze zamiast na samym GameObject.activeSelf.
+    public bool IsPickedUp { get; private set; }
+
+    public void MarkPickedUp()
+    {
+        IsPickedUp = true;
+    }
+
     // Ustawia dane przedmiotu i liczbe sztuk. Uzywane przy spawnowaniu/upuszczaniu
-    // przedmiotu w swiecie oraz przy aktualizacji resztek stacku na ziemi.
+    // przedmiotu w swiecie oraz przy aktualizacji resztek stacku na ziemi - w obu
+    // przypadkach przedmiot na nowo staje sie obecnym w swiecie celem podniesienia.
     public void Initialize(IItemData item, int count)
     {
         itemDataAsset = item as ScriptableObject;
         stackCount = count;
+        IsPickedUp = false;
     }
 
     private void Awake()

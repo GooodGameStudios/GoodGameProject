@@ -39,6 +39,7 @@ public class RockDeathEffect : MonoBehaviour
     private Renderer rockRenderer;
     private MaterialPropertyBlock propertyBlock;
     private Color baseColor;
+    private bool skipAnimation;
 
     private void Awake()
     {
@@ -46,8 +47,22 @@ public class RockDeathEffect : MonoBehaviour
         propertyBlock = new MaterialPropertyBlock();
     }
 
+    // Wolane przez GoldDepositManager.RestoreMinedRocks tuz przed Damageable.Kill() -
+    // ten kamien "umarl" juz w poprzedniej sesji, wiec przy odtwarzaniu zapisu nie
+    // powinien ponownie odgrywac fizyki/zanikania, tylko od razu zniknac.
+    public void SkipNextDeathAnimation()
+    {
+        skipAnimation = true;
+    }
+
     public void OnDeath()
     {
+        if (skipAnimation)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Highlightable highlightable = GetComponent<Highlightable>();
         if (highlightable != null)
         {
