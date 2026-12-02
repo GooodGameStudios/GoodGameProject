@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5897355067116212571}
   - component: {fileID: 6570823541599044982}
   - component: {fileID: 6254127564048440717}
+  - component: {fileID: 9040644158267950584}
   m_Layer: 3
   m_Name: gold_ore_1
   m_TagString: Untagged
@@ -58,6 +59,7 @@ MonoBehaviour:
   - {fileID: 7875242404076082335}
   goldOreNodes:
   - {fileID: 1608050430617133173}
+  collapseAfterRocks: 0
 --- !u!114 &6570823541599044982
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82,6 +84,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 143a2fa6a47dca543945378383db2ae6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RequiresPickaxe
+--- !u!114 &9040644158267950584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3890793660150002597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5534b612ab13a74b86b822aa89dd925, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneObjectId
+  id: 
 --- !u!1001 &443375853287653838
 PrefabInstance:
   m_ObjectHideFlags: 0

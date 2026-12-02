@@ -9,6 +9,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8962833825146681246}
+  - component: {fileID: 4071160306000811969}
+  - component: {fileID: 6589483770745142005}
+  - component: {fileID: 1060889530230810440}
   m_Layer: 3
   m_Name: p_pickaxe_01
   m_TagString: Untagged
@@ -32,6 +35,46 @@ Transform:
   - {fileID: 7630793423651771934}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4071160306000811969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8977043314799483984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81db8dd72f1cf4244b540861515f361e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PooledObject
+--- !u!114 &6589483770745142005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8977043314799483984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b06a9fca5daa79f4d91bb94696318689, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldItem
+  itemDataAsset: {fileID: 11400000, guid: 1e90035b366a5b7449afd5cd5a261723, type: 2}
+  stackCount: 1
+  poolRoot: {fileID: 8977043314799483984}
+--- !u!114 &1060889530230810440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8977043314799483984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5534b612ab13a74b86b822aa89dd925, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneObjectId
+  id: 
 --- !u!1001 &7956944979452752373
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -98,12 +141,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c30a8ce21e1e2ff48819315adc1865ea, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 484686086142137596}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c30a8ce21e1e2ff48819315adc1865ea, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7884945805605308232}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c30a8ce21e1e2ff48819315adc1865ea, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 1906355951177060416}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c30a8ce21e1e2ff48819315adc1865ea, type: 3}
       insertIndex: -1
@@ -117,33 +154,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c30a8ce21e1e2ff48819315adc1865ea, type: 3}
   m_PrefabInstance: {fileID: 7956944979452752373}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &484686086142137596
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7110575356244315300}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 81db8dd72f1cf4244b540861515f361e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PooledObject
---- !u!114 &7884945805605308232
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7110575356244315300}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b06a9fca5daa79f4d91bb94696318689, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WorldItem
-  itemDataAsset: {fileID: 11400000, guid: 1e90035b366a5b7449afd5cd5a261723, type: 2}
-  stackCount: 1
-  poolRoot: {fileID: 8977043314799483984}
 --- !u!114 &1906355951177060416
 MonoBehaviour:
   m_ObjectHideFlags: 0

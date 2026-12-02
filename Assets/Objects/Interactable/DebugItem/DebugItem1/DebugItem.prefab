@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 7603781839840455248}
   - component: {fileID: 1711813696466086051}
+  - component: {fileID: -3293020929839319028}
+  - component: {fileID: 8013886209965163274}
   m_Layer: 3
   m_Name: DebugItem
   m_TagString: Untagged
@@ -45,6 +47,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81db8dd72f1cf4244b540861515f361e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PooledObject
+--- !u!114 &-3293020929839319028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3711511498403132011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5534b612ab13a74b86b822aa89dd925, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneObjectId
+  id: 
+--- !u!114 &8013886209965163274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3711511498403132011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b06a9fca5daa79f4d91bb94696318689, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldItem
+  itemDataAsset: {fileID: 11400000, guid: 3d6bfd5c08ccd974ea5bb520ea0a81ed, type: 2}
+  stackCount: 1
+  poolRoot: {fileID: 3711511498403132011}
 --- !u!1 &5042937412266259941
 GameObject:
   m_ObjectHideFlags: 0
@@ -58,7 +88,6 @@ GameObject:
   - component: {fileID: 7405669133438250860}
   - component: {fileID: 4424087826297727423}
   - component: {fileID: 28093688521685799}
-  - component: {fileID: 2233924052814303943}
   m_Layer: 3
   m_Name: Sphere
   m_TagString: Untagged
@@ -171,21 +200,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 68870bb8c2398df479987905bb0ccdf8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Highlightable
-  outlineMaterial: {fileID: 2100000, guid: f3b6a1d2c4e54af7b8d9e0c1a2b3c4d5, type: 2}
-  outlineColor: {r: 0.6, g: 0.6, b: 0.2, a: 1}
-  outlineWidth: 0.03
---- !u!114 &2233924052814303943
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5042937412266259941}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b06a9fca5daa79f4d91bb94696318689, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WorldItem
-  itemDataAsset: {fileID: 11400000, guid: 3d6bfd5c08ccd974ea5bb520ea0a81ed, type: 2}
-  stackCount: 1
-  poolRoot: {fileID: 3711511498403132011}
+  outlineLayerName: Outline
+  group: {fileID: 0}
+  onlyHighlightWhenGrouped: 0

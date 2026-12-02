@@ -20,6 +20,9 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 
     private int rocksDestroyed;
 
+    // Odczytywane przez DepositSaveDataProvider przy zapisie gry.
+    public int RocksDestroyed => rocksDestroyed;
+
     public void TakeDamage(float amount)
     {
         foreach (Damageable rock in rockOrder)
@@ -55,6 +58,28 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
         foreach (Damageable rock in rockOrder)
         {
             if (rock != null && !rock.IsDead) rock.Kill();
+        }
+    }
+
+    // Przywraca stan zloza po wczytaniu zapisu (DepositSaveDataReceiver), odtwarzajac
+    // wczesniej wybite kamienie przez ta sama sciezke co normalne zniszczenie
+    // (Damageable.Kill) - zawalenie sciany i wypadniecie rudy dzieje sie samo, przez
+    // juz istniejacy NotifyRockDestroyed, bez duplikowania tej logiki tutaj.
+    public void RestoreMinedRocks(int count)
+    {
+        int toKill = Mathf.Min(count, rockOrder.Count);
+        Debug.Log($"[GoldDepositManager] {name}: RestoreMinedRocks({count}), rockOrder.Count={rockOrder.Count}, toKill={toKill}");
+
+        for (int i = 0; i < toKill; i++)
+        {
+            if (rockOrder[i] != null && !rockOrder[i].IsDead)
+            {
+                rockOrder[i].Kill();
+            }
+            else
+            {
+                Debug.Log($"[GoldDepositManager] {name}: rockOrder[{i}] jest null albo juz mial IsDead=true przed RestoreMinedRocks.");
+            }
         }
     }
 }

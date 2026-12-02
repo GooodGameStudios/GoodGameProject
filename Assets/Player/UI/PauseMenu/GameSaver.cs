@@ -15,25 +15,35 @@ public class GameSaver : MonoBehaviour
     {
         PlayerSaveDataProvider.OnPlayerDataCaptured += HandlePlayerDataCaptured;
         InventorySaveDataProvider.OnInventoryDataCaptured += HandleInventoryDataCaptured;
+        WorldItemSaveDataProvider.OnWorldItemsCaptured += HandleWorldItemsCaptured;
+        DepositSaveDataProvider.OnDepositsCaptured += HandleDepositsCaptured;
     }
 
     private void OnDisable()
     {
         PlayerSaveDataProvider.OnPlayerDataCaptured -= HandlePlayerDataCaptured;
         InventorySaveDataProvider.OnInventoryDataCaptured -= HandleInventoryDataCaptured;
+        WorldItemSaveDataProvider.OnWorldItemsCaptured -= HandleWorldItemsCaptured;
+        DepositSaveDataProvider.OnDepositsCaptured -= HandleDepositsCaptured;
     }
 
     // Wypelniane synchronicznie w ramach OnSaveRequested?.Invoke() w SaveGame -
     // kazdy provider odpowiada wlasnymi danymi, zanim zapis trafi na dysk.
     private PlayerSaveData capturedPlayerData;
     private InventorySaveData capturedInventoryData;
+    private string[] capturedPresentWorldItemIds;
+    private DepositSaveData[] capturedDeposits;
     private bool playerDataWasCaptured;
+    private bool worldItemsWereCaptured;
 
     // Podpinane pod przycisk "Save" w UI.
     public void SaveGame()
     {
         playerDataWasCaptured = false;
         capturedInventoryData = null;
+        capturedPresentWorldItemIds = null;
+        capturedDeposits = null;
+        worldItemsWereCaptured = false;
 
         OnSaveRequested?.Invoke();
 
@@ -47,8 +57,15 @@ public class GameSaver : MonoBehaviour
         {
             sceneName = SceneManager.GetActiveScene().name,
             player = capturedPlayerData,
-            // InventorySaveDataProvider jest opcjonalny - jego brak w scenie nie blokuje zapisu.
-            inventory = capturedInventoryData ?? new InventorySaveData()
+            // InventorySaveDataProvider/WorldItemSaveDataProvider/DepositSaveDataProvider
+            // sa opcjonalne - ich brak w scenie nie blokuje zapisu.
+            inventory = capturedInventoryData ?? new InventorySaveData(),
+            worldState = new WorldStateSaveData
+            {
+                worldItemsTracked = worldItemsWereCaptured,
+                presentWorldItemIds = capturedPresentWorldItemIds ?? new string[0],
+                deposits = capturedDeposits ?? new DepositSaveData[0]
+            }
         };
 
         SaveSystem.Save(data);
@@ -63,5 +80,16 @@ public class GameSaver : MonoBehaviour
     private void HandleInventoryDataCaptured(InventorySaveData inventoryData)
     {
         capturedInventoryData = inventoryData;
+    }
+
+    private void HandleWorldItemsCaptured(WorldStateSaveData worldItemsData)
+    {
+        worldItemsWereCaptured = true;
+        capturedPresentWorldItemIds = worldItemsData.presentWorldItemIds;
+    }
+
+    private void HandleDepositsCaptured(WorldStateSaveData depositsData)
+    {
+        capturedDeposits = depositsData.deposits;
     }
 }

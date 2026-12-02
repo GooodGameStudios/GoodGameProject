@@ -41,7 +41,10 @@ public class PlayerItemPickup : MonoBehaviour
     {
         if (interactor == null || interactor.CurrentTarget == null) return;
 
-        WorldItem worldItem = interactor.CurrentTarget.GetComponent<WorldItem>();
+        // WorldItem moze siedziec na tym samym obiekcie co Highlightable albo wyzej
+        // w hierarchii (np. na korzeniu prefaba, razem z PooledObject/SceneObjectId) -
+        // GetComponentInParent obejmuje oba przypadki.
+        WorldItem worldItem = interactor.CurrentTarget.GetComponentInParent<WorldItem>();
         if (worldItem == null || worldItem.ItemData == null) return;
 
         IItemData pickedItem = worldItem.ItemData;
