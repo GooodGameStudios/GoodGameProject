@@ -9,6 +9,8 @@ public class PauseMenu : MonoBehaviour
 
     [SerializeField] private InputActionAsset inputActions;
 
+    private PlayerMovement playerMovement;
+
     private InputAction pauseAction;
 
     private bool isMenuOpen = false;
@@ -19,6 +21,7 @@ public class PauseMenu : MonoBehaviour
     private void Awake()
     {
         pauseAction = inputActions.FindActionMap("PlayerMenus").FindAction("MainMenu");
+        playerMovement = FindFirstObjectByType<PlayerMovement>();
     }
 
     private void OnEnable()
@@ -62,6 +65,7 @@ public class PauseMenu : MonoBehaviour
     private void OpenPauseMenu()
     {
         isMenuOpen = true;
+        playerMovement.SetPaused(true);
         previousWindowStates = new bool[windowsToHide.Length];
 
         for (int i = 0; i < windowsToHide.Length; i++)
@@ -79,6 +83,7 @@ public class PauseMenu : MonoBehaviour
     public void ResumeGame()
     {
         isMenuOpen = false;
+        playerMovement.SetPaused(false);
         pauseMenuUI.SetActive(false);
         for (int i = 0; i < windowsToHide.Length; i++)
         {
