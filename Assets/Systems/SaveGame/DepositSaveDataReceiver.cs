@@ -23,13 +23,9 @@ public class DepositSaveDataReceiver : MonoBehaviour
     private void ApplyDepositsData(WorldStateSaveData worldState)
     {
         DepositSaveData[] deposits = worldState?.deposits ?? new DepositSaveData[0];
-        Debug.Log($"[DepositSaveDataReceiver] zapisanych zloz: {deposits.Length}");
         if (deposits.Length == 0) return;
 
-        GoldDepositManager[] foundDeposits = FindObjectsByType<GoldDepositManager>(FindObjectsSortMode.None);
-        Debug.Log($"[DepositSaveDataReceiver] znalezionych GoldDepositManager w scenie: {foundDeposits.Length}");
-
-        foreach (GoldDepositManager deposit in foundDeposits)
+        foreach (GoldDepositManager deposit in FindObjectsByType<GoldDepositManager>(FindObjectsSortMode.None))
         {
             if (!deposit.TryGetComponent(out SceneObjectId sceneId) || string.IsNullOrEmpty(sceneId.Id))
             {
@@ -43,7 +39,6 @@ public class DepositSaveDataReceiver : MonoBehaviour
                 if (savedDeposit.id != sceneId.Id) continue;
 
                 matched = true;
-                Debug.Log($"[DepositSaveDataReceiver] {deposit.name} (id={sceneId.Id}): przywracam rocksDestroyed={savedDeposit.rocksDestroyed}");
                 deposit.RestoreMinedRocks(savedDeposit.rocksDestroyed);
                 break;
             }

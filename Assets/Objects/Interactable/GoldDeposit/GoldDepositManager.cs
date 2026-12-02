@@ -68,18 +68,10 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     public void RestoreMinedRocks(int count)
     {
         int toKill = Mathf.Min(count, rockOrder.Count);
-        Debug.Log($"[GoldDepositManager] {name}: RestoreMinedRocks({count}), rockOrder.Count={rockOrder.Count}, toKill={toKill}");
 
         for (int i = 0; i < toKill; i++)
         {
-            if (rockOrder[i] != null && !rockOrder[i].IsDead)
-            {
-                rockOrder[i].Kill();
-            }
-            else
-            {
-                Debug.Log($"[GoldDepositManager] {name}: rockOrder[{i}] jest null albo juz mial IsDead=true przed RestoreMinedRocks.");
-            }
+            if (rockOrder[i] != null && !rockOrder[i].IsDead) rockOrder[i].Kill();
         }
     }
 }

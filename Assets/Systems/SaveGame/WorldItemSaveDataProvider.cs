@@ -29,11 +29,15 @@ public class WorldItemSaveDataProvider : MonoBehaviour
     {
         List<string> presentIds = new();
 
-        // FindObjectsByType domyslnie zwraca tylko aktywne obiekty - podniesiony
-        // przedmiot przechodzi przez WorldItemPoolManager.Release (deaktywacja),
-        // wiec sam wypada z tego skanu, bez potrzeby osobnego sledzenia zdarzen.
+        // FindObjectsByType domyslnie zwraca tylko aktywne obiekty - zwykly podniesiony
+        // przedmiot przechodzi przez WorldItemPoolManager.Release (deaktywacja) i sam
+        // wypada z tego skanu. Ale ten sam, pulowany obiekt bywa tez ponownie uzyty jako
+        // model trzymany w rece (wciaz aktywny!) - stad dodatkowy warunek IsPickedUp,
+        // zeby nie uznac trzymanego w rece przedmiotu za "wciaz lezacy w swiecie".
         foreach (WorldItem worldItem in FindObjectsByType<WorldItem>(FindObjectsSortMode.None))
         {
+            if (worldItem.IsPickedUp) continue;
+
             if (worldItem.TryGetComponent(out SceneObjectId sceneId) && !string.IsNullOrEmpty(sceneId.Id))
             {
                 presentIds.Add(sceneId.Id);
