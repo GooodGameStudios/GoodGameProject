@@ -109,7 +109,17 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
 
         for (int i = 0; i < toKill; i++)
         {
-            if (rockOrder[i] != null && !rockOrder[i].IsDead) rockOrder[i].Kill();
+            if (rockOrder[i] == null || rockOrder[i].IsDead) continue;
+
+            // Kamien juz raz "umarl" w poprzedniej sesji - przy odtwarzaniu nie
+            // powinien ponownie odegrac fizyki/zanikania (RockDeathEffect), tylko
+            // od razu zniknac.
+            if (rockOrder[i].TryGetComponent(out RockDeathEffect deathEffect))
+            {
+                deathEffect.SkipNextDeathAnimation();
+            }
+
+            rockOrder[i].Kill();
         }
 
         suppressOreOnRestore = false;
