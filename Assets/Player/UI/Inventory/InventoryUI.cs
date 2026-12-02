@@ -28,6 +28,7 @@ public class InventoryUI : MonoBehaviour
         if (slotIndex < 0 || slotIndex >= slotImages.Length) return;
 
         slotImages[slotIndex].sprite = slot.Item.Icon;
+        SetSlotAlpha(slotIndex, 1f);
 
         if (slotIndex < stackTexts.Length)
         {
@@ -41,10 +42,18 @@ public class InventoryUI : MonoBehaviour
         if (slotIndex < 0 || slotIndex >= slotImages.Length) return;
 
         slotImages[slotIndex].sprite = null;
+        SetSlotAlpha(slotIndex, 0f);
 
         if (slotIndex < stackTexts.Length)
         {
             stackTexts[slotIndex].text = string.Empty;
         }
+    }
+
+    private void SetSlotAlpha(int slotIndex, float alpha)
+    {
+        Color color = slotImages[slotIndex].color;
+        color.a = alpha;
+        slotImages[slotIndex].color = color;
     }
 }
