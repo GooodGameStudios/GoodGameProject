@@ -13,6 +13,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float RunSpeed = 9.0f;
     [SerializeField] private float Gravity = -20.0f;
     [SerializeField] private float JumpHeight = 1.0f;
+    private bool isPaused;
+    
 
     [Header("Climbing")]
     [SerializeField] private LayerMask climbableLayer;
@@ -80,6 +82,22 @@ public class PlayerMovement : MonoBehaviour
         Cursor.visible = false;
     }
 
+    public void SetPaused(bool paused)
+    {
+        isPaused = paused;
+
+        if (paused)
+        {
+            moveInput = Vector2.zero;
+            isRunning = false;
+            jumpRequested = false;
+            dashRequested = false;
+            wallJumpRequested = false;
+        }
+    }
+
+
+
     private void Update()
     {
         stamina.UpdateStamina(isRunning, moveInput.magnitude > 0.1f);
@@ -142,12 +160,16 @@ public class PlayerMovement : MonoBehaviour
      //Daje PlayerMoving kierunek ruchu
     public void OnMove(InputAction.CallbackContext context)
     {
+        if (isPaused)
+            return;
         moveInput = context.ReadValue<Vector2>();
     }
 
     //Zaczyna i kończy bieg
     public void OnRun(InputAction.CallbackContext context)
     {
+        if (isPaused)
+            return;
         if (context.performed)
             isRunning = stamina.CurrentStamina > 0f;
         else if (context.canceled)
@@ -157,6 +179,8 @@ public class PlayerMovement : MonoBehaviour
     //Pozwala na skos
     public void OnJump(InputAction.CallbackContext context)
     {
+        if (isPaused)
+            return;
         if (context.performed)
         {
             if (isClimbing)
@@ -175,6 +199,8 @@ public class PlayerMovement : MonoBehaviour
     //Dashuje trigger
     public void OnDash(InputAction.CallbackContext context)
     {
+        if (isPaused)
+            return;
         if (context.performed)
         {
             dashRequested = true;
