@@ -38,14 +38,21 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _Alpha: 0.1
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Smoothness: 0.8
+    - _RingFrequency: 12
+    - _RingSpeed: 2
+    - _RippleDuration: 2.5
+    - _RippleTime: 1
+    - _Smoothness: 0.4
     - _SpeedFall: 0.3
-    - _StrenghtPuddle: 0.15
+    - _StrenghtPuddle: 0.1
     - _WaterNoise: 6.76
+    - _WavesActive: 0
     m_Colors:
-    - _BaseColor: {r: 0.068218224, g: 0.54023147, b: 0.6886792, a: 1}
+    - _BaseColor: {r: 0.509434, g: 0.42306146, b: 0.31479174, a: 1}
+    - _RippleOrigin: {r: 0.5, g: 0.5, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &7104087492434152013

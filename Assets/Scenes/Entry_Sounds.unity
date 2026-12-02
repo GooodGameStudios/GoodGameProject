@@ -59635,6 +59635,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 5001725712839138632, guid: 30cea39d4cbd94a4cbbd0728341e57eb, type: 3}
+      propertyPath: m_Size.y
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 5042425983177537169, guid: 30cea39d4cbd94a4cbbd0728341e57eb, type: 3}
       propertyPath: m_LocalScale.x
       value: 31.535278
