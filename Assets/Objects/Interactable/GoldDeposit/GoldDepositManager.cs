@@ -19,7 +19,16 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     [SerializeField] private int collapseAfterRocks;
 
     private int rocksDestroyed;
-    private bool suppressOreOnRestore;
+
+    // true tylko w trakcie RestoreMinedRocks - kamienie "umieraja" ponownie przez
+    // ten sam kod co normalne wydobycie, ale efekt na zywo (fizyka/zanikanie) ma
+    // byc wtedy pominiety.
+    private bool isRestoringFromSave;
+
+    // Ustawiane razem z isRestoringFromSave - czy ruda byla juz podniesiona PRZED
+    // zapisem (patrz OreCollected). Osobna flaga, bo odtwarzanie moze dotyczyc tez
+    // zloza w pelni wydobytego, ktorego ruda nadal lezy nie podniesiona.
+    private bool oreAlreadyCollectedOnRestore;
 
     // Odczytywane przez DepositSaveDataProvider przy zapisie gry.
     public int RocksDestroyed => rocksDestroyed;
@@ -74,7 +83,7 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
         // ale sam GoldOreNode trzeba mimo to usunac, bo inaczej po usunieciu
         // zaslaniajacych go kamieni zostanie widoczny (choc juz nie do podniesienia),
         // sprawiajac wrazenie, ze ruda "wrocila".
-        if (suppressOreOnRestore)
+        if (isRestoringFromSave && oreAlreadyCollectedOnRestore)
         {
             foreach (GoldOreNode goldOreNode in goldOreNodes)
             {
@@ -93,8 +102,23 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     {
         foreach (Damageable rock in rockOrder)
         {
-            if (rock != null && !rock.IsDead) rock.Kill();
+            KillRock(rock);
         }
+    }
+
+    // Wspolna sciezka zabijania kamienia dla normalnego zawalenia (CollapseRemainingRocks)
+    // i odtwarzania z zapisu (RestoreMinedRocks) - zeby obie mialy ten sam efekt
+    // pominiecia animacji smierci podczas odtwarzania (patrz isRestoringFromSave).
+    private void KillRock(Damageable rock)
+    {
+        if (rock == null || rock.IsDead) return;
+
+        if (isRestoringFromSave && rock.TryGetComponent(out RockDeathEffect deathEffect))
+        {
+            deathEffect.SkipNextDeathAnimation();
+        }
+
+        rock.Kill();
     }
 
     // Przywraca stan zloza po wczytaniu zapisu (DepositSaveDataReceiver), odtwarzajac
@@ -105,23 +129,14 @@ public class GoldDepositManager : MonoBehaviour, IDamageable, IRequiresPickaxe
     {
         int toKill = Mathf.Min(count, rockOrder.Count);
 
-        suppressOreOnRestore = oreAlreadyCollected;
+        isRestoringFromSave = true;
+        oreAlreadyCollectedOnRestore = oreAlreadyCollected;
 
         for (int i = 0; i < toKill; i++)
         {
-            if (rockOrder[i] == null || rockOrder[i].IsDead) continue;
-
-            // Kamien juz raz "umarl" w poprzedniej sesji - przy odtwarzaniu nie
-            // powinien ponownie odegrac fizyki/zanikania (RockDeathEffect), tylko
-            // od razu zniknac.
-            if (rockOrder[i].TryGetComponent(out RockDeathEffect deathEffect))
-            {
-                deathEffect.SkipNextDeathAnimation();
-            }
-
-            rockOrder[i].Kill();
+            KillRock(rockOrder[i]);
         }
 
-        suppressOreOnRestore = false;
+        isRestoringFromSave = false;
     }
 }

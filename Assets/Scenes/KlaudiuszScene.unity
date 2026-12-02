@@ -1190,6 +1190,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: final wall
       objectReference: {fileID: 0}
+    - target: {fileID: 6655973242542040506, guid: 0438af1009ea11140b94223fc87f7553, type: 3}
+      propertyPath: id
+      value: f5a4b0ed575c48b1b60a9d10331287f0
+      objectReference: {fileID: 0}
     - target: {fileID: 7610983588527222233, guid: 0438af1009ea11140b94223fc87f7553, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.44
