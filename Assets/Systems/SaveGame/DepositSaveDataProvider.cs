@@ -32,7 +32,12 @@ public class DepositSaveDataProvider : MonoBehaviour
         {
             if (!deposit.TryGetComponent(out SceneObjectId sceneId) || string.IsNullOrEmpty(sceneId.Id)) continue;
 
-            deposits.Add(new DepositSaveData { id = sceneId.Id, rocksDestroyed = deposit.RocksDestroyed });
+            deposits.Add(new DepositSaveData
+            {
+                id = sceneId.Id,
+                rocksDestroyed = deposit.RocksDestroyed,
+                oreCollected = deposit.OreCollected
+            });
         }
 
         return new WorldStateSaveData { deposits = deposits.ToArray() };

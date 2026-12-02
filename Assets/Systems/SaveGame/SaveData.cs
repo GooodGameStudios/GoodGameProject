@@ -69,4 +69,9 @@ public class DepositSaveData
 {
     public string id;
     public int rocksDestroyed;
+
+    // Czy ruda zostala faktycznie PODNIESIONA (nie tylko wydobyta) przed zapisem -
+    // patrz GoldDepositManager.OreCollected. Odrozna to od sytuacji, w ktorej zloze
+    // jest w pelni wydobyte, ale ruda nadal lezy nie podniesiona w swiecie.
+    public bool oreCollected;
 }

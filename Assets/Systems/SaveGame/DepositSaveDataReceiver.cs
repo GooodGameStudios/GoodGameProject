@@ -39,7 +39,7 @@ public class DepositSaveDataReceiver : MonoBehaviour
                 if (savedDeposit.id != sceneId.Id) continue;
 
                 matched = true;
-                deposit.RestoreMinedRocks(savedDeposit.rocksDestroyed);
+                deposit.RestoreMinedRocks(savedDeposit.rocksDestroyed, savedDeposit.oreCollected);
                 break;
             }
 
