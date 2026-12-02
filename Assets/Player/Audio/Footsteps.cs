@@ -87,7 +87,7 @@ public class Footsteps : MonoBehaviour
         // Zmienna przechowuj¹ca parametr FMOD. Domyœlnie ustawiona na null/pusty string.
         string surfaceParameter = null;
 
-        Debug.Log(layerName);
+        //Debug.Log(layerName);
         // Instrukcja SWITCH do mapowania Tagu na Parametr FMOD.
         switch (layerName)
         {
@@ -113,7 +113,7 @@ public class Footsteps : MonoBehaviour
             soundInstance = RuntimeManager.CreateInstance(eventRef);
             soundInstance.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject.transform));
             // Ustawia parametr FMOD na podstawie ustalonej wartoœci.
-            soundInstance.setParameterByNameWithLabel("Footsteps Surface", surfaceParameter);
+            soundInstance.setParameterByNameWithLabel("Footsteps", surfaceParameter);
             soundInstance.start();
             soundInstance.release();
         }

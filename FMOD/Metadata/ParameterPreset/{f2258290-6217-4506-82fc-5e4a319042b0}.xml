@@ -24,9 +24,6 @@
 			<value>Gold</value>
 			<value>Water</value>
 		</property>
-		<property name="isGlobal">
-			<value>true</value>
-		</property>
 		<property name="initialValue">
 			<value>1</value>
 		</property>
