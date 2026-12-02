@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3413493994242373469}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: p_pillar_bridge_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -95,6 +95,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 7884b2ce16779d54eaa6a317e0facad5, type: 3}
       propertyPath: m_Name
       value: f_pillar_bridge_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7884b2ce16779d54eaa6a317e0facad5, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8416272007918961125, guid: 7884b2ce16779d54eaa6a317e0facad5, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: -678588488315902003, guid: 7884b2ce16779d54eaa6a317e0facad5, type: 3}

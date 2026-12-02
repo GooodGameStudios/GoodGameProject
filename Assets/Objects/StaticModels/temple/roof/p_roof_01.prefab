@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1244949200879378476}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: p_roof_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -83,6 +83,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 5401f35e5505a4243894c98160ab1d92, type: 3}
       propertyPath: m_Name
       value: f_roof_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 5401f35e5505a4243894c98160ab1d92, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
