@@ -49413,7 +49413,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 621576928235081244, guid: f77ea8b3a636e294eb90678d9d851152, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.18
       objectReference: {fileID: 0}
     - target: {fileID: 621576928235081244, guid: f77ea8b3a636e294eb90678d9d851152, type: 3}
       propertyPath: m_LocalPosition.z
@@ -49447,9 +49447,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 838591273455076797, guid: f77ea8b3a636e294eb90678d9d851152, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.25
+      objectReference: {fileID: 0}
     - target: {fileID: 3890793660150002597, guid: f77ea8b3a636e294eb90678d9d851152, type: 3}
       propertyPath: m_Name
       value: gold_ore_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4734033628134962302, guid: f77ea8b3a636e294eb90678d9d851152, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.06
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -154056,6 +154064,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1707685184}
     m_Modifications:
+    - target: {fileID: 946534981772052768, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.559
+      objectReference: {fileID: 0}
+    - target: {fileID: 946534981772052768, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.384
+      objectReference: {fileID: 0}
+    - target: {fileID: 946534981772052768, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.022
+      objectReference: {fileID: 0}
     - target: {fileID: 3409654232734967059, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
       propertyPath: m_Name
       value: gold_ore_4
@@ -154099,6 +154119,18 @@ PrefabInstance:
     - target: {fileID: 3983790716763976364, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8989603176731572544, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.136
+      objectReference: {fileID: 0}
+    - target: {fileID: 8989603176731572544, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.714
+      objectReference: {fileID: 0}
+    - target: {fileID: 8989603176731572544, guid: 836d099706fbeac4ca3ed02e025fae03, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3.066
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -168173,6 +168205,18 @@ PrefabInstance:
     - target: {fileID: 4781146995514708349, guid: c9e57a5b501a58a4482cfb5b1bcaf77a, type: 3}
       propertyPath: m_Name
       value: gold_ore_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6482657905487481711, guid: c9e57a5b501a58a4482cfb5b1bcaf77a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6482657905487481711, guid: c9e57a5b501a58a4482cfb5b1bcaf77a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.176
+      objectReference: {fileID: 0}
+    - target: {fileID: 6482657905487481711, guid: c9e57a5b501a58a4482cfb5b1bcaf77a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.125
       objectReference: {fileID: 0}
     - target: {fileID: 8991076869387496410, guid: c9e57a5b501a58a4482cfb5b1bcaf77a, type: 3}
       propertyPath: m_LocalPosition.x
