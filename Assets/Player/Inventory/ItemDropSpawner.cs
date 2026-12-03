@@ -17,6 +17,9 @@ public class ItemDropSpawner : MonoBehaviour
         GameObject dropped = WorldItemPoolManager.Instance.Get(item.Prefab);
         dropped.transform.SetParent(null);
         dropped.transform.SetPositionAndRotation(spawnPosition, origin.rotation);
+        // Model mogl byc wczesniej zmniejszony do trzymania w rece (WeaponHolderController) -
+        // przy wyrzuceniu do swiata przywracamy oryginalna skale z prefaba.
+        dropped.transform.localScale = item.Prefab.transform.localScale;
 
         // Przekazanie informacji o przedmiocie i liczbie sztuk do nowo utworzonego obiektu.
         WorldItem worldItem = dropped.GetComponentInChildren<WorldItem>();

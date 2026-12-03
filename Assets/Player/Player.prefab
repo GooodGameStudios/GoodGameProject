@@ -29,8 +29,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 690070604154652817}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00000005724901, y: -0.00000011728592, z: -0.0000000029932066, w: 1}
-  m_LocalPosition: {x: 0, y: 0.00000017881393, z: 0}
+  m_LocalRotation: {x: -0.00000002859912, y: -0.8394442, z: -0.000000049683994, w: 0.54344594}
+  m_LocalPosition: {x: 114.885, y: -6.557, z: 94.657}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1070,6 +1070,34 @@ PrefabInstance:
     - target: {fileID: 543278537338575624, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
       propertyPath: m_Layer
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.000792
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.000054
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.00033
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.3838885
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.47481728
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.6812779
+      objectReference: {fileID: 0}
+    - target: {fileID: 697919709725156700, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.40378037
       objectReference: {fileID: 0}
     - target: {fileID: 743157609876713710, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
       propertyPath: m_Layer

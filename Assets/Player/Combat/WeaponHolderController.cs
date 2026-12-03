@@ -123,6 +123,9 @@ public class WeaponHolderController : MonoBehaviour
         currentView.transform.SetParent(weaponHolder);
         currentView.transform.localPosition = Vector3.zero;
         currentView.transform.localRotation = Quaternion.identity;
+        // W rece model jest mniejszy niz w swiecie (patrz ItemDropSpawner, ktory
+        // przywraca oryginalna skale prefaba przy wyrzuceniu).
+        currentView.transform.localScale = new Vector3(0.01f, 0.01f, 0.01f);
     }
 
     private void ClearCurrentView()
