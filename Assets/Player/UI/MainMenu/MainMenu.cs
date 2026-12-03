@@ -45,6 +45,12 @@ public class MainMenu : MonoBehaviour
 
     public void QuitGame()
     {
-        Debug.Log("QuitGame");
+        // Application.Quit nie dziala w edytorze - tam tylko zatrzymujemy Play Mode,
+        // zeby mozna bylo przetestowac przycisk bez wychodzenia z Unity.
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 }
