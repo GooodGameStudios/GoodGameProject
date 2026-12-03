@@ -215,7 +215,6 @@ GameObject:
   - component: {fileID: 7199483918065800874}
   - component: {fileID: 3829419293060273364}
   - component: {fileID: 899486279614064358}
-  - component: {fileID: 7925245749160820524}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -237,6 +236,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5678504152076170936}
+  - {fileID: 89206375422665797}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!143 &2226059279460988961
@@ -258,7 +258,7 @@ CharacterController:
   m_Enabled: 1
   serializedVersion: 3
   m_Height: 2
-  m_Radius: 0.5
+  m_Radius: 0.3
   m_SlopeLimit: 45
   m_StepOffset: 0.25
   m_SkinWidth: 0.08
@@ -554,8 +554,8 @@ MonoBehaviour:
   cameraTarget: {fileID: 5678504152076170936}
   controller: {fileID: 2226059279460988961}
   mouseSensitivity: 0.1
-  UpCameraLookBlock: 90
-  DownCameraLookBlock: -90
+  UpCameraLookBlock: 80
+  DownCameraLookBlock: -80
   walkBobFrequency: 8
   runBobFrequency: 13
   walkBobAmplitude: 0.07
@@ -675,6 +675,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemDropSpawner
   throwForce: 5
   dropDistance: 1
+  spawnPosition: {fileID: 89206375422665797}
 --- !u!114 &6903707534175657947
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -883,29 +884,6 @@ MonoBehaviour:
       Data4: -425666624
     Path: event:/Jump_Landing
   playerMovement: {fileID: 252586133308983236}
---- !u!136 &7925245749160820524
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1588114378868659741}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &5167313214710471193
 GameObject:
   m_ObjectHideFlags: 0
@@ -1001,6 +979,37 @@ MonoBehaviour:
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
   FollowOffset: {x: 0, y: 0, z: 0}
+--- !u!1 &5540140892460324424
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 89206375422665797}
+  m_Layer: 0
+  m_Name: ItemDropSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &89206375422665797
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5540140892460324424}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.6, z: 0.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4995589745368401278}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7438630292455859349
 GameObject:
   m_ObjectHideFlags: 0

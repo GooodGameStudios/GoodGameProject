@@ -9,7 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2411399531533589504}
-  m_Layer: 0
+  - component: {fileID: 4548610490792158607}
+  - component: {fileID: 5032031075818159399}
+  - component: {fileID: 1431452501657356119}
+  m_Layer: 3
   m_Name: p_gold_ore_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32,6 +35,46 @@ Transform:
   - {fileID: 6207768425128144267}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4548610490792158607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3217375449411508019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81db8dd72f1cf4244b540861515f361e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PooledObject
+--- !u!114 &5032031075818159399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3217375449411508019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5534b612ab13a74b86b822aa89dd925, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneObjectId
+  id: 
+--- !u!114 &1431452501657356119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3217375449411508019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b06a9fca5daa79f4d91bb94696318689, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WorldItem
+  itemDataAsset: {fileID: 11400000, guid: 8554fab477e7963459f3ccd443647d94, type: 2}
+  stackCount: 10
+  poolRoot: {fileID: 3217375449411508019}
 --- !u!1001 &5885313023758518880
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -87,6 +130,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
       propertyPath: m_Name
       value: f_gold_ore_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 42ee8d79cfe8db346a422dfba4911e7b, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -168,6 +215,10 @@ MonoBehaviour:
   oreItemAsset: {fileID: 11400000, guid: 8554fab477e7963459f3ccd443647d94, type: 2}
   stackCount: 1
   oreRigidbody: {fileID: 4721466406038336417}
+  maxLaunchVelocity: 6
+  settleFixedFrames: 3
+  rigidbodyDrag: 1.5
+  rigidbodyAngularDrag: 3
 --- !u!54 &4721466406038336417
 Rigidbody:
   m_ObjectHideFlags: 0
