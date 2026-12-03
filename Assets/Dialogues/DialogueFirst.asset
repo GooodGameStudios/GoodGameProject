@@ -15,12 +15,12 @@ MonoBehaviour:
   lines:
   - message: "Fergun!!! You\u2019re going to mine gold down this tunnel, me and the
       boys are going to a different section."
-    duration: 4
+    duration: 7
   - message: "Once you\u2019re finished find us and help, and don\u2019t you dare
       to slack off!"
-    duration: 4
+    duration: 7
   - message: 
     duration: 2
   - message: "Always left with the hardest job. Alright, let\u2019s get this over
       with."
-    duration: 4
+    duration: 5

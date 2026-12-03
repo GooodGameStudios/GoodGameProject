@@ -325,7 +325,7 @@ public class PlayerMovement : MonoBehaviour
 
         Vector3 rayOrigin = controller.bounds.center;
 
-        float rayLength = controller.bounds.extents.y + 0.30f;
+        float rayLength = controller.bounds.extents.y + 0.50f;
 
         isGrounded = Physics.Raycast(
             rayOrigin,

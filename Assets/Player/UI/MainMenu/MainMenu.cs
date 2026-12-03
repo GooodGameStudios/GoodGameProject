@@ -21,7 +21,7 @@ public class MainMenu : MonoBehaviour
 
     public void NewGame()
     {
-        const string startingScene = "KlaudiuszScene";
+        const string startingScene = "S_Entry";
 
         if (SaveSystem.SaveExists())
         {

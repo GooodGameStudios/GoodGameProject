@@ -623,6 +623,8 @@ MonoBehaviour:
   mantleForwardDistance: 0.3
   footsteps: {fileID: 899486279614064358}
   moveInput: {x: 0, y: 0}
+  wallJumpRequested: 0
+  jumpRequested: 0
   isGrounded: 0
   isDashing: 0
   isRunning: 0
@@ -880,7 +882,6 @@ MonoBehaviour:
       Data3: 1074684804
       Data4: -425666624
     Path: event:/Jump_Landing
-  isJumping: 0
   playerMovement: {fileID: 252586133308983236}
 --- !u!136 &7925245749160820524
 CapsuleCollider:
@@ -1185,6 +1186,10 @@ PrefabInstance:
     - target: {fileID: 3174940391095506789, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
       propertyPath: m_Layer
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3257013075292924135, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3530292412991301550, guid: 6033cf37ff69d3740ab2a6a3bf2c259f, type: 3}
       propertyPath: m_Layer

@@ -9,12 +9,15 @@ EditorBuildSettings:
     path: Assets/Scenes/MainGame/S_MainMenu.unity
     guid: 691fc9de80cbc8a4fa4ece25b0e93711
   - enabled: 1
+    path: Assets/Scenes/MainGame/S_Entry.unity
+    guid: c494bf6bcd024434cb3b79fbe55d018d
+  - enabled: 0
     path: Assets/Scenes/S_Models.unity
     guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Patryk Scene.unity
     guid: a9756f77f3accd941ae1791e39198228
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/KlaudiuszScene.unity
     guid: 5e94f97c405547f4a9f608eca5f3daf5
   m_configObjects:
