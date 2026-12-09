@@ -4,6 +4,7 @@ using UnityEngine.UI;
 public class HealthUI : MonoBehaviour
 {
     [SerializeField] private Slider healthSlider;
+    [SerializeField] private DialogueData nameofdialogue;
 
 
     private void OnEnable()
@@ -19,6 +20,7 @@ public class HealthUI : MonoBehaviour
     //
     private void UpdateHealthUI(float currentHealth, float maxHealth)
     {
+        DialogueEvents.RequestDialogue(nameofdialogue);
         if (healthSlider == null)
             return;
         if (maxHealth <= 0f)

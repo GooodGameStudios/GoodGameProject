@@ -13,17 +13,26 @@ public class DialogueUI : MonoBehaviour
         dialogueText.gameObject.SetActive(false);
     }
 
+    private void OnEnable()
+    {
+        DialogueEvents.OnDialogueRequested += ShowDialogue;
+    }
+
+    private void OnDisable()
+    {
+        DialogueEvents.OnDialogueRequested -= ShowDialogue;
+    }
 
     public void ShowDialogue(DialogueData dialogue)
     {
-        if (dialogue == null) 
+        if (dialogue == null)
             return;
 
         if (currentDialogue != null)
             StopCoroutine(currentDialogue);
+
         currentDialogue = StartCoroutine(DisplayDialogue(dialogue));
     }
-
 
     private IEnumerator DisplayDialogue(DialogueData dialogue)
     {
