@@ -569,6 +569,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HealthUI
   healthSlider: {fileID: 5794209801122802844}
+  nameofdialogue: {fileID: 11400000, guid: 1388d8bd65f0d8a45a6212484e3be681, type: 2}
 --- !u!1 &6149080618345603149
 GameObject:
   m_ObjectHideFlags: 0
@@ -1641,7 +1642,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7305926782647607141, guid: 7858045b90bdb5f4b94a1a1747400e85, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -226
+      value: -124
       objectReference: {fileID: 0}
     - target: {fileID: 7305926782647607141, guid: 7858045b90bdb5f4b94a1a1747400e85, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
