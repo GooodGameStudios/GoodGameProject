@@ -607,6 +607,7 @@ MonoBehaviour:
   RunSpeed: 8
   Gravity: -20
   JumpHeight: 1
+  minFallHeightForLandingSound: 0.3
   climbableLayer:
     serializedVersion: 2
     m_Bits: 64

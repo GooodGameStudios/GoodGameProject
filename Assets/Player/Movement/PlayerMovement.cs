@@ -51,6 +51,7 @@ public class PlayerMovement : MonoBehaviour
     public bool isGrounded;
 
     public event Action OnLanded;
+    public event Action OnDashStarted;
 
     private bool dashRequested;
     public bool isDashing;
@@ -231,6 +232,7 @@ public class PlayerMovement : MonoBehaviour
         dashTimer = 0f;
         isDashing = true;
         nextDashTime = Time.time + dashCooldown;
+        OnDashStarted?.Invoke();
     }
 
     //Kierunek dashaa

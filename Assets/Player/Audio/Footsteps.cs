@@ -1,7 +1,6 @@
 using FMOD.Studio;
 using FMODUnity;
 using UnityEngine;
-using static UnityEngine.LowLevelPhysics2D.PhysicsLayers;
 
 public class Footsteps : MonoBehaviour
 {
@@ -23,16 +22,18 @@ public class Footsteps : MonoBehaviour
     {
         distToGround = GetComponent<Collider>().bounds.extents.y;
         playerMovement.OnLanded += PlayLanding;
+        playerMovement.OnDashStarted += PlayDashSound;
     }
 
     private void OnDestroy()
     {
         playerMovement.OnLanded -= PlayLanding;
+        playerMovement.OnDashStarted -= PlayDashSound;
     }
 
     private void Update()
     {
-        if (playerMovement.IsMoving)
+        if (playerMovement.IsMoving && playerMovement.isGrounded)
         {
             float footstepInterval = playerMovement.isRunning ? 0.25f : 0.45f;
 
@@ -42,13 +43,6 @@ public class Footsteps : MonoBehaviour
                 PlayFootsteps();
             }
         }
-
-        if (playerMovement.isDashing)
-        {
-            PlayDash(jumpSoundInstance, jumpEvent);
-        }
-
-
     }
 
     public void PlayFootsteps()
@@ -68,6 +62,11 @@ public class Footsteps : MonoBehaviour
         soundInstance.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject.transform));
         soundInstance.start();
         soundInstance.release();
+    }
+
+    private void PlayDashSound()
+    {
+        PlayDash(jumpSoundInstance, jumpEvent);
     }
 
     private void PlayLanding()
