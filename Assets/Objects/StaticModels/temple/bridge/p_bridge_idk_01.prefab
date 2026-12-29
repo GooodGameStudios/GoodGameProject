@@ -88,6 +88,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ebf4bc3a92986994c9059338227997da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f30c71438f50fbd459be4f478f28b0ba, type: 2}
     - target: {fileID: 919132149155446097, guid: ebf4bc3a92986994c9059338227997da, type: 3}
       propertyPath: m_Name
       value: f_bridge_idk_01
